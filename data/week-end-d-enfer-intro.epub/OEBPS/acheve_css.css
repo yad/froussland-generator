@@ -1,0 +1,77 @@
+/* CSS FENIXX */
+
+@charset"utf-8";
+@page{margin: 15pt;}
+
+body
+{
+	font-style: normal;
+	font-weight: normal;
+	margin: 0;
+	font-family: serif;
+}
+
+.header
+{
+	font-size: 3em;
+}
+
+.acheve
+{
+	text-align: center;
+	margin-left: 8%;
+	margin-right: 8%;
+	font-size: 90%;
+}
+
+p
+{
+	margin: 0;
+	padding: 0;
+}
+
+sup
+{
+    font-size: 80%;
+    vertical-align: super;
+    line-height: 0.3em;
+}
+
+small
+{
+	font-size: 80%;
+}
+
+.p {}
+
+.p-c, .p-c-br
+{
+    text-align: center;
+}
+
+.p-blanc {}
+
+.sep_para
+{
+	text-align: center;
+	font-size: 110%;
+	margin-top: 1em;
+	margin-bottom: 1em;
+}
+
+.illustype_image
+{
+    text-align: center;
+    margin-top: 1em;
+    margin-bottom: 1em;
+    page-break-inside: avoid;
+	position: relative;
+}
+
+.image {}
+
+img
+{
+    max-width: 100%;
+	max-height: 100%;
+}

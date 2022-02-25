@@ -1,0 +1,2209 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+<head>
+	<meta name="dtb:uid" content="9782014613377"/>
+	<meta name="dtb:totalPageCount" content="164"/>
+</head>
+<docTitle>
+	<text>Week-end d'enfer : Reflets mortels</text>
+</docTitle>
+<navMap>
+	<navPoint id="toc1" playOrder="1">
+		<navLabel>
+			<text>Couverture</text>
+		</navLabel>
+		<content src="e9782014613377_cov01.xhtml"/>
+	</navPoint>
+	<navPoint id="toc2" playOrder="2">
+		<navLabel>
+			<text>Présentation</text>
+		</navLabel>
+		<content src="e9782014613377_bck01.xhtml"/>
+	</navPoint>
+	<navPoint id="toc3" playOrder="3">
+		<navLabel>
+			<text>Page de titre</text>
+		</navLabel>
+		<content src="e9782014613377_tp01.xhtml"/>
+	</navPoint>
+	<navPoint id="toc4" playOrder="4">
+		<navLabel>
+			<text>Sommaire</text>
+		</navLabel>
+		<content src="e9782014613377_toc01.xhtml"/>
+		<navPoint id="toc5" playOrder="5">
+			<navLabel>
+				<text>Un curieux enlèvement...</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title1"/>
+		</navPoint>
+		<navPoint id="toc6" playOrder="6">
+			<navLabel>
+				<text>Comment jouer ?</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title2"/>
+		</navPoint>
+		<navPoint id="toc7" playOrder="7">
+			<navLabel>
+				<text>Le Phœnix</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title3"/>
+		</navPoint>
+		<navPoint id="toc8" playOrder="8">
+			<navLabel>
+				<text>L’équipement des agents</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title4"/>
+		</navPoint>
+		<navPoint id="toc9" playOrder="9">
+			<navLabel>
+				<text>Les armes de défense</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title5"/>
+		</navPoint>
+		<navPoint id="toc10" playOrder="10">
+			<navLabel>
+				<text>Le garage du Phœnix</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title6"/>
+		</navPoint>
+		<navPoint id="toc11" playOrder="11">
+			<navLabel>
+				<text>Les agents du Phœnix</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title7"/>
+		</navPoint>
+		<navPoint id="toc12" playOrder="12">
+			<navLabel>
+				<text>Les 8 règles du Phoenix</text>
+			</navLabel>
+			<content src="e9782014613377_fm01.xhtml#title8"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc13" playOrder="13">
+		<navLabel>
+			<text>Vendredi 17h27 : Mémé fait du solex</text>
+		</navLabel>
+		<content src="e9782014613377_c01.xhtml"/>
+		<navPoint id="toc14" playOrder="14">
+			<navLabel>
+				<text>1</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title10"/>
+		</navPoint>
+		<navPoint id="toc15" playOrder="15">
+			<navLabel>
+				<text>2</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title11"/>
+		</navPoint>
+		<navPoint id="toc16" playOrder="16">
+			<navLabel>
+				<text>3</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title12"/>
+		</navPoint>
+		<navPoint id="toc17" playOrder="17">
+			<navLabel>
+				<text>4</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title13"/>
+		</navPoint>
+		<navPoint id="toc18" playOrder="18">
+			<navLabel>
+				<text>5</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title14"/>
+		</navPoint>
+		<navPoint id="toc19" playOrder="19">
+			<navLabel>
+				<text>6</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title15"/>
+		</navPoint>
+		<navPoint id="toc20" playOrder="20">
+			<navLabel>
+				<text>7</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title16"/>
+		</navPoint>
+		<navPoint id="toc21" playOrder="21">
+			<navLabel>
+				<text>8</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title17"/>
+		</navPoint>
+		<navPoint id="toc22" playOrder="22">
+			<navLabel>
+				<text>9</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title18"/>
+		</navPoint>
+		<navPoint id="toc23" playOrder="23">
+			<navLabel>
+				<text>10</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title19"/>
+		</navPoint>
+		<navPoint id="toc24" playOrder="24">
+			<navLabel>
+				<text>11</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title20"/>
+		</navPoint>
+		<navPoint id="toc25" playOrder="25">
+			<navLabel>
+				<text>12</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title21"/>
+		</navPoint>
+		<navPoint id="toc26" playOrder="26">
+			<navLabel>
+				<text>13</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title22"/>
+		</navPoint>
+		<navPoint id="toc27" playOrder="27">
+			<navLabel>
+				<text>14</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title23"/>
+		</navPoint>
+		<navPoint id="toc28" playOrder="28">
+			<navLabel>
+				<text>15</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title24"/>
+		</navPoint>
+		<navPoint id="toc29" playOrder="29">
+			<navLabel>
+				<text>16</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title25"/>
+		</navPoint>
+		<navPoint id="toc30" playOrder="30">
+			<navLabel>
+				<text>17</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title26"/>
+		</navPoint>
+		<navPoint id="toc31" playOrder="31">
+			<navLabel>
+				<text>18</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title27"/>
+		</navPoint>
+		<navPoint id="toc32" playOrder="32">
+			<navLabel>
+				<text>19</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title28"/>
+		</navPoint>
+		<navPoint id="toc33" playOrder="33">
+			<navLabel>
+				<text>20</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title29"/>
+		</navPoint>
+		<navPoint id="toc34" playOrder="34">
+			<navLabel>
+				<text>21</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title30"/>
+		</navPoint>
+		<navPoint id="toc35" playOrder="35">
+			<navLabel>
+				<text>22</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title31"/>
+		</navPoint>
+		<navPoint id="toc36" playOrder="36">
+			<navLabel>
+				<text>23</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title32"/>
+		</navPoint>
+		<navPoint id="toc37" playOrder="37">
+			<navLabel>
+				<text>24</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title33"/>
+		</navPoint>
+		<navPoint id="toc38" playOrder="38">
+			<navLabel>
+				<text>25</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title34"/>
+		</navPoint>
+		<navPoint id="toc39" playOrder="39">
+			<navLabel>
+				<text>26</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title35"/>
+		</navPoint>
+		<navPoint id="toc40" playOrder="40">
+			<navLabel>
+				<text>27</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title36"/>
+		</navPoint>
+		<navPoint id="toc41" playOrder="41">
+			<navLabel>
+				<text>28</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title37"/>
+		</navPoint>
+		<navPoint id="toc42" playOrder="42">
+			<navLabel>
+				<text>29</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title38"/>
+		</navPoint>
+		<navPoint id="toc43" playOrder="43">
+			<navLabel>
+				<text>30</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title39"/>
+		</navPoint>
+		<navPoint id="toc44" playOrder="44">
+			<navLabel>
+				<text>31</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title40"/>
+		</navPoint>
+		<navPoint id="toc45" playOrder="45">
+			<navLabel>
+				<text>32</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title41"/>
+		</navPoint>
+		<navPoint id="toc46" playOrder="46">
+			<navLabel>
+				<text>33</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title42"/>
+		</navPoint>
+		<navPoint id="toc47" playOrder="47">
+			<navLabel>
+				<text>34</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title43"/>
+		</navPoint>
+		<navPoint id="toc48" playOrder="48">
+			<navLabel>
+				<text>35</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title44"/>
+		</navPoint>
+		<navPoint id="toc49" playOrder="49">
+			<navLabel>
+				<text>36</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title45"/>
+		</navPoint>
+		<navPoint id="toc50" playOrder="50">
+			<navLabel>
+				<text>37</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title46"/>
+		</navPoint>
+		<navPoint id="toc51" playOrder="51">
+			<navLabel>
+				<text>38</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title47"/>
+		</navPoint>
+		<navPoint id="toc52" playOrder="52">
+			<navLabel>
+				<text>39</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title48"/>
+		</navPoint>
+		<navPoint id="toc53" playOrder="53">
+			<navLabel>
+				<text>40</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title49"/>
+		</navPoint>
+		<navPoint id="toc54" playOrder="54">
+			<navLabel>
+				<text>41</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title50"/>
+		</navPoint>
+		<navPoint id="toc55" playOrder="55">
+			<navLabel>
+				<text>42</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title51"/>
+		</navPoint>
+		<navPoint id="toc56" playOrder="56">
+			<navLabel>
+				<text>43</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title52"/>
+		</navPoint>
+		<navPoint id="toc57" playOrder="57">
+			<navLabel>
+				<text>44</text>
+			</navLabel>
+			<content src="e9782014613377_c01.xhtml#title53"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc58" playOrder="58">
+		<navLabel>
+			<text>Samedi 8h39 : les ennuis commencent</text>
+		</navLabel>
+		<content src="e9782014613377_c02.xhtml"/>
+		<navPoint id="toc59" playOrder="59">
+			<navLabel>
+				<text>45</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title55"/>
+		</navPoint>
+		<navPoint id="toc60" playOrder="60">
+			<navLabel>
+				<text>46</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title56"/>
+		</navPoint>
+		<navPoint id="toc61" playOrder="61">
+			<navLabel>
+				<text>47</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title57"/>
+		</navPoint>
+		<navPoint id="toc62" playOrder="62">
+			<navLabel>
+				<text>48</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title58"/>
+		</navPoint>
+		<navPoint id="toc63" playOrder="63">
+			<navLabel>
+				<text>49</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title59"/>
+		</navPoint>
+		<navPoint id="toc64" playOrder="64">
+			<navLabel>
+				<text>50</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title60"/>
+		</navPoint>
+		<navPoint id="toc65" playOrder="65">
+			<navLabel>
+				<text>51</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title61"/>
+		</navPoint>
+		<navPoint id="toc66" playOrder="66">
+			<navLabel>
+				<text>52</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title62"/>
+		</navPoint>
+		<navPoint id="toc67" playOrder="67">
+			<navLabel>
+				<text>53</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title63"/>
+		</navPoint>
+		<navPoint id="toc68" playOrder="68">
+			<navLabel>
+				<text>54</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title64"/>
+		</navPoint>
+		<navPoint id="toc69" playOrder="69">
+			<navLabel>
+				<text>55</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title65"/>
+		</navPoint>
+		<navPoint id="toc70" playOrder="70">
+			<navLabel>
+				<text>56</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title66"/>
+		</navPoint>
+		<navPoint id="toc71" playOrder="71">
+			<navLabel>
+				<text>57</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title67"/>
+		</navPoint>
+		<navPoint id="toc72" playOrder="72">
+			<navLabel>
+				<text>58</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title68"/>
+		</navPoint>
+		<navPoint id="toc73" playOrder="73">
+			<navLabel>
+				<text>59</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title69"/>
+		</navPoint>
+		<navPoint id="toc74" playOrder="74">
+			<navLabel>
+				<text>60</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title70"/>
+		</navPoint>
+		<navPoint id="toc75" playOrder="75">
+			<navLabel>
+				<text>61</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title71"/>
+		</navPoint>
+		<navPoint id="toc76" playOrder="76">
+			<navLabel>
+				<text>62</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title72"/>
+		</navPoint>
+		<navPoint id="toc77" playOrder="77">
+			<navLabel>
+				<text>63</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title73"/>
+		</navPoint>
+		<navPoint id="toc78" playOrder="78">
+			<navLabel>
+				<text>64</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title74"/>
+		</navPoint>
+		<navPoint id="toc79" playOrder="79">
+			<navLabel>
+				<text>65</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title75"/>
+		</navPoint>
+		<navPoint id="toc80" playOrder="80">
+			<navLabel>
+				<text>66</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title76"/>
+		</navPoint>
+		<navPoint id="toc81" playOrder="81">
+			<navLabel>
+				<text>67</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title77"/>
+		</navPoint>
+		<navPoint id="toc82" playOrder="82">
+			<navLabel>
+				<text>68</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title78"/>
+		</navPoint>
+		<navPoint id="toc83" playOrder="83">
+			<navLabel>
+				<text>69</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title79"/>
+		</navPoint>
+		<navPoint id="toc84" playOrder="84">
+			<navLabel>
+				<text>70</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title80"/>
+		</navPoint>
+		<navPoint id="toc85" playOrder="85">
+			<navLabel>
+				<text>71</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title81"/>
+		</navPoint>
+		<navPoint id="toc86" playOrder="86">
+			<navLabel>
+				<text>72</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title82"/>
+		</navPoint>
+		<navPoint id="toc87" playOrder="87">
+			<navLabel>
+				<text>73</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title83"/>
+		</navPoint>
+		<navPoint id="toc88" playOrder="88">
+			<navLabel>
+				<text>74</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title84"/>
+		</navPoint>
+		<navPoint id="toc89" playOrder="89">
+			<navLabel>
+				<text>75</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title85"/>
+		</navPoint>
+		<navPoint id="toc90" playOrder="90">
+			<navLabel>
+				<text>76</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title86"/>
+		</navPoint>
+		<navPoint id="toc91" playOrder="91">
+			<navLabel>
+				<text>77</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title87"/>
+		</navPoint>
+		<navPoint id="toc92" playOrder="92">
+			<navLabel>
+				<text>78</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title88"/>
+		</navPoint>
+		<navPoint id="toc93" playOrder="93">
+			<navLabel>
+				<text>79</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title89"/>
+		</navPoint>
+		<navPoint id="toc94" playOrder="94">
+			<navLabel>
+				<text>80</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title90"/>
+		</navPoint>
+		<navPoint id="toc95" playOrder="95">
+			<navLabel>
+				<text>81</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title91"/>
+		</navPoint>
+		<navPoint id="toc96" playOrder="96">
+			<navLabel>
+				<text>82</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title92"/>
+		</navPoint>
+		<navPoint id="toc97" playOrder="97">
+			<navLabel>
+				<text>83</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title93"/>
+		</navPoint>
+		<navPoint id="toc98" playOrder="98">
+			<navLabel>
+				<text>84</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title94"/>
+		</navPoint>
+		<navPoint id="toc99" playOrder="99">
+			<navLabel>
+				<text>85</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title95"/>
+		</navPoint>
+		<navPoint id="toc100" playOrder="100">
+			<navLabel>
+				<text>86</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title96"/>
+		</navPoint>
+		<navPoint id="toc101" playOrder="101">
+			<navLabel>
+				<text>87</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title97"/>
+		</navPoint>
+		<navPoint id="toc102" playOrder="102">
+			<navLabel>
+				<text>88</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title98"/>
+		</navPoint>
+		<navPoint id="toc103" playOrder="103">
+			<navLabel>
+				<text>89</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title99"/>
+		</navPoint>
+		<navPoint id="toc104" playOrder="104">
+			<navLabel>
+				<text>90</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title100"/>
+		</navPoint>
+		<navPoint id="toc105" playOrder="105">
+			<navLabel>
+				<text>91</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title101"/>
+		</navPoint>
+		<navPoint id="toc106" playOrder="106">
+			<navLabel>
+				<text>92</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title102"/>
+		</navPoint>
+		<navPoint id="toc107" playOrder="107">
+			<navLabel>
+				<text>93</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title103"/>
+		</navPoint>
+		<navPoint id="toc108" playOrder="108">
+			<navLabel>
+				<text>94</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title104"/>
+		</navPoint>
+		<navPoint id="toc109" playOrder="109">
+			<navLabel>
+				<text>95</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title105"/>
+		</navPoint>
+		<navPoint id="toc110" playOrder="110">
+			<navLabel>
+				<text>96</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title106"/>
+		</navPoint>
+		<navPoint id="toc111" playOrder="111">
+			<navLabel>
+				<text>97</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title107"/>
+		</navPoint>
+		<navPoint id="toc112" playOrder="112">
+			<navLabel>
+				<text>98</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title108"/>
+		</navPoint>
+		<navPoint id="toc113" playOrder="113">
+			<navLabel>
+				<text>99</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title109"/>
+		</navPoint>
+		<navPoint id="toc114" playOrder="114">
+			<navLabel>
+				<text>100</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title110"/>
+		</navPoint>
+		<navPoint id="toc115" playOrder="115">
+			<navLabel>
+				<text>101</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title111"/>
+		</navPoint>
+		<navPoint id="toc116" playOrder="116">
+			<navLabel>
+				<text>102</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title112"/>
+		</navPoint>
+		<navPoint id="toc117" playOrder="117">
+			<navLabel>
+				<text>103</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title113"/>
+		</navPoint>
+		<navPoint id="toc118" playOrder="118">
+			<navLabel>
+				<text>104</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title114"/>
+		</navPoint>
+		<navPoint id="toc119" playOrder="119">
+			<navLabel>
+				<text>105</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title115"/>
+		</navPoint>
+		<navPoint id="toc120" playOrder="120">
+			<navLabel>
+				<text>106</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title116"/>
+		</navPoint>
+		<navPoint id="toc121" playOrder="121">
+			<navLabel>
+				<text>107</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title117"/>
+		</navPoint>
+		<navPoint id="toc122" playOrder="122">
+			<navLabel>
+				<text>108</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title118"/>
+		</navPoint>
+		<navPoint id="toc123" playOrder="123">
+			<navLabel>
+				<text>109</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title119"/>
+		</navPoint>
+		<navPoint id="toc124" playOrder="124">
+			<navLabel>
+				<text>110</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title120"/>
+		</navPoint>
+		<navPoint id="toc125" playOrder="125">
+			<navLabel>
+				<text>111</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title121"/>
+		</navPoint>
+		<navPoint id="toc126" playOrder="126">
+			<navLabel>
+				<text>112</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title122"/>
+		</navPoint>
+		<navPoint id="toc127" playOrder="127">
+			<navLabel>
+				<text>113</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title123"/>
+		</navPoint>
+		<navPoint id="toc128" playOrder="128">
+			<navLabel>
+				<text>114</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title124"/>
+		</navPoint>
+		<navPoint id="toc129" playOrder="129">
+			<navLabel>
+				<text>115</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title125"/>
+		</navPoint>
+		<navPoint id="toc130" playOrder="130">
+			<navLabel>
+				<text>116</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title126"/>
+		</navPoint>
+		<navPoint id="toc131" playOrder="131">
+			<navLabel>
+				<text>117</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title127"/>
+		</navPoint>
+		<navPoint id="toc132" playOrder="132">
+			<navLabel>
+				<text>118</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title128"/>
+		</navPoint>
+		<navPoint id="toc133" playOrder="133">
+			<navLabel>
+				<text>119</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title129"/>
+		</navPoint>
+		<navPoint id="toc134" playOrder="134">
+			<navLabel>
+				<text>120</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title130"/>
+		</navPoint>
+		<navPoint id="toc135" playOrder="135">
+			<navLabel>
+				<text>121</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title131"/>
+		</navPoint>
+		<navPoint id="toc136" playOrder="136">
+			<navLabel>
+				<text>122</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title132"/>
+		</navPoint>
+		<navPoint id="toc137" playOrder="137">
+			<navLabel>
+				<text>123</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title133"/>
+		</navPoint>
+		<navPoint id="toc138" playOrder="138">
+			<navLabel>
+				<text>124</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title134"/>
+		</navPoint>
+		<navPoint id="toc139" playOrder="139">
+			<navLabel>
+				<text>125</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title135"/>
+		</navPoint>
+		<navPoint id="toc140" playOrder="140">
+			<navLabel>
+				<text>126</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title136"/>
+		</navPoint>
+		<navPoint id="toc141" playOrder="141">
+			<navLabel>
+				<text>127</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title137"/>
+		</navPoint>
+		<navPoint id="toc142" playOrder="142">
+			<navLabel>
+				<text>128</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title138"/>
+		</navPoint>
+		<navPoint id="toc143" playOrder="143">
+			<navLabel>
+				<text>129</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title139"/>
+		</navPoint>
+		<navPoint id="toc144" playOrder="144">
+			<navLabel>
+				<text>130</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title140"/>
+		</navPoint>
+		<navPoint id="toc145" playOrder="145">
+			<navLabel>
+				<text>131</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title141"/>
+		</navPoint>
+		<navPoint id="toc146" playOrder="146">
+			<navLabel>
+				<text>132</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title142"/>
+		</navPoint>
+		<navPoint id="toc147" playOrder="147">
+			<navLabel>
+				<text>133</text>
+			</navLabel>
+			<content src="e9782014613377_c02.xhtml#title143"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc148" playOrder="148">
+		<navLabel>
+			<text>Samedi 15h02 : une leçon particulière</text>
+		</navLabel>
+		<content src="e9782014613377_c03.xhtml"/>
+		<navPoint id="toc149" playOrder="149">
+			<navLabel>
+				<text>134</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title145"/>
+		</navPoint>
+		<navPoint id="toc150" playOrder="150">
+			<navLabel>
+				<text>135</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title146"/>
+		</navPoint>
+		<navPoint id="toc151" playOrder="151">
+			<navLabel>
+				<text>136</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title147"/>
+		</navPoint>
+		<navPoint id="toc152" playOrder="152">
+			<navLabel>
+				<text>137</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title148"/>
+		</navPoint>
+		<navPoint id="toc153" playOrder="153">
+			<navLabel>
+				<text>138</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title149"/>
+		</navPoint>
+		<navPoint id="toc154" playOrder="154">
+			<navLabel>
+				<text>139</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title150"/>
+		</navPoint>
+		<navPoint id="toc155" playOrder="155">
+			<navLabel>
+				<text>140</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title151"/>
+		</navPoint>
+		<navPoint id="toc156" playOrder="156">
+			<navLabel>
+				<text>141</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title152"/>
+		</navPoint>
+		<navPoint id="toc157" playOrder="157">
+			<navLabel>
+				<text>142</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title153"/>
+		</navPoint>
+		<navPoint id="toc158" playOrder="158">
+			<navLabel>
+				<text>143</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title154"/>
+		</navPoint>
+		<navPoint id="toc159" playOrder="159">
+			<navLabel>
+				<text>144</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title155"/>
+		</navPoint>
+		<navPoint id="toc160" playOrder="160">
+			<navLabel>
+				<text>145</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title156"/>
+		</navPoint>
+		<navPoint id="toc161" playOrder="161">
+			<navLabel>
+				<text>146</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title157"/>
+		</navPoint>
+		<navPoint id="toc162" playOrder="162">
+			<navLabel>
+				<text>147</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title158"/>
+		</navPoint>
+		<navPoint id="toc163" playOrder="163">
+			<navLabel>
+				<text>148</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title159"/>
+		</navPoint>
+		<navPoint id="toc164" playOrder="164">
+			<navLabel>
+				<text>149</text>
+			</navLabel>
+			<content src="e9782014613377_c03.xhtml#title160"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc165" playOrder="165">
+		<navLabel>
+			<text>Samedi 19h12 : le grand départ</text>
+		</navLabel>
+		<content src="e9782014613377_c04.xhtml"/>
+		<navPoint id="toc166" playOrder="166">
+			<navLabel>
+				<text>150</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title162"/>
+		</navPoint>
+		<navPoint id="toc167" playOrder="167">
+			<navLabel>
+				<text>151</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title163"/>
+		</navPoint>
+		<navPoint id="toc168" playOrder="168">
+			<navLabel>
+				<text>152</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title164"/>
+		</navPoint>
+		<navPoint id="toc169" playOrder="169">
+			<navLabel>
+				<text>153</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title165"/>
+		</navPoint>
+		<navPoint id="toc170" playOrder="170">
+			<navLabel>
+				<text>154</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title166"/>
+		</navPoint>
+		<navPoint id="toc171" playOrder="171">
+			<navLabel>
+				<text>155</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title167"/>
+		</navPoint>
+		<navPoint id="toc172" playOrder="172">
+			<navLabel>
+				<text>156</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title168"/>
+		</navPoint>
+		<navPoint id="toc173" playOrder="173">
+			<navLabel>
+				<text>157</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title169"/>
+		</navPoint>
+		<navPoint id="toc174" playOrder="174">
+			<navLabel>
+				<text>158</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title170"/>
+		</navPoint>
+		<navPoint id="toc175" playOrder="175">
+			<navLabel>
+				<text>159</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title171"/>
+		</navPoint>
+		<navPoint id="toc176" playOrder="176">
+			<navLabel>
+				<text>160</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title172"/>
+		</navPoint>
+		<navPoint id="toc177" playOrder="177">
+			<navLabel>
+				<text>161</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title173"/>
+		</navPoint>
+		<navPoint id="toc178" playOrder="178">
+			<navLabel>
+				<text>162</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title174"/>
+		</navPoint>
+		<navPoint id="toc179" playOrder="179">
+			<navLabel>
+				<text>163</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title175"/>
+		</navPoint>
+		<navPoint id="toc180" playOrder="180">
+			<navLabel>
+				<text>164</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title176"/>
+		</navPoint>
+		<navPoint id="toc181" playOrder="181">
+			<navLabel>
+				<text>165</text>
+			</navLabel>
+			<content src="e9782014613377_c04.xhtml#title177"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc182" playOrder="182">
+		<navLabel>
+			<text>Samedi 19h28 : de l’autre côté</text>
+		</navLabel>
+		<content src="e9782014613377_c05.xhtml"/>
+		<navPoint id="toc183" playOrder="183">
+			<navLabel>
+				<text>166</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title179"/>
+		</navPoint>
+		<navPoint id="toc184" playOrder="184">
+			<navLabel>
+				<text>167</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title180"/>
+		</navPoint>
+		<navPoint id="toc185" playOrder="185">
+			<navLabel>
+				<text>168</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title181"/>
+		</navPoint>
+		<navPoint id="toc186" playOrder="186">
+			<navLabel>
+				<text>169</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title182"/>
+		</navPoint>
+		<navPoint id="toc187" playOrder="187">
+			<navLabel>
+				<text>170</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title183"/>
+		</navPoint>
+		<navPoint id="toc188" playOrder="188">
+			<navLabel>
+				<text>171</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title184"/>
+		</navPoint>
+		<navPoint id="toc189" playOrder="189">
+			<navLabel>
+				<text>172</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title185"/>
+		</navPoint>
+		<navPoint id="toc190" playOrder="190">
+			<navLabel>
+				<text>173</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title186"/>
+		</navPoint>
+		<navPoint id="toc191" playOrder="191">
+			<navLabel>
+				<text>174</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title187"/>
+		</navPoint>
+		<navPoint id="toc192" playOrder="192">
+			<navLabel>
+				<text>175</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title188"/>
+		</navPoint>
+		<navPoint id="toc193" playOrder="193">
+			<navLabel>
+				<text>176</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title189"/>
+		</navPoint>
+		<navPoint id="toc194" playOrder="194">
+			<navLabel>
+				<text>177</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title190"/>
+		</navPoint>
+		<navPoint id="toc195" playOrder="195">
+			<navLabel>
+				<text>178</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title191"/>
+		</navPoint>
+		<navPoint id="toc196" playOrder="196">
+			<navLabel>
+				<text>179</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title192"/>
+		</navPoint>
+		<navPoint id="toc197" playOrder="197">
+			<navLabel>
+				<text>180</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title193"/>
+		</navPoint>
+		<navPoint id="toc198" playOrder="198">
+			<navLabel>
+				<text>181</text>
+			</navLabel>
+			<content src="e9782014613377_c05.xhtml#title194"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc199" playOrder="199">
+		<navLabel>
+			<text>Samedi 23h41 : la sombre ville</text>
+		</navLabel>
+		<content src="e9782014613377_c06.xhtml"/>
+		<navPoint id="toc200" playOrder="200">
+			<navLabel>
+				<text>182</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title196"/>
+		</navPoint>
+		<navPoint id="toc201" playOrder="201">
+			<navLabel>
+				<text>183</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title197"/>
+		</navPoint>
+		<navPoint id="toc202" playOrder="202">
+			<navLabel>
+				<text>184</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title198"/>
+		</navPoint>
+		<navPoint id="toc203" playOrder="203">
+			<navLabel>
+				<text>185</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title199"/>
+		</navPoint>
+		<navPoint id="toc204" playOrder="204">
+			<navLabel>
+				<text>186</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title200"/>
+		</navPoint>
+		<navPoint id="toc205" playOrder="205">
+			<navLabel>
+				<text>187</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title201"/>
+		</navPoint>
+		<navPoint id="toc206" playOrder="206">
+			<navLabel>
+				<text>188</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title202"/>
+		</navPoint>
+		<navPoint id="toc207" playOrder="207">
+			<navLabel>
+				<text>189</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title203"/>
+		</navPoint>
+		<navPoint id="toc208" playOrder="208">
+			<navLabel>
+				<text>190</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title204"/>
+		</navPoint>
+		<navPoint id="toc209" playOrder="209">
+			<navLabel>
+				<text>191</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title205"/>
+		</navPoint>
+		<navPoint id="toc210" playOrder="210">
+			<navLabel>
+				<text>192</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title206"/>
+		</navPoint>
+		<navPoint id="toc211" playOrder="211">
+			<navLabel>
+				<text>193</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title207"/>
+		</navPoint>
+		<navPoint id="toc212" playOrder="212">
+			<navLabel>
+				<text>194</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title208"/>
+		</navPoint>
+		<navPoint id="toc213" playOrder="213">
+			<navLabel>
+				<text>195</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title209"/>
+		</navPoint>
+		<navPoint id="toc214" playOrder="214">
+			<navLabel>
+				<text>196</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title210"/>
+		</navPoint>
+		<navPoint id="toc215" playOrder="215">
+			<navLabel>
+				<text>197</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title211"/>
+		</navPoint>
+		<navPoint id="toc216" playOrder="216">
+			<navLabel>
+				<text>198</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title212"/>
+		</navPoint>
+		<navPoint id="toc217" playOrder="217">
+			<navLabel>
+				<text>199</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title213"/>
+		</navPoint>
+		<navPoint id="toc218" playOrder="218">
+			<navLabel>
+				<text>200</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title214"/>
+		</navPoint>
+		<navPoint id="toc219" playOrder="219">
+			<navLabel>
+				<text>201</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title215"/>
+		</navPoint>
+		<navPoint id="toc220" playOrder="220">
+			<navLabel>
+				<text>202</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title216"/>
+		</navPoint>
+		<navPoint id="toc221" playOrder="221">
+			<navLabel>
+				<text>203</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title217"/>
+		</navPoint>
+		<navPoint id="toc222" playOrder="222">
+			<navLabel>
+				<text>204</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title218"/>
+		</navPoint>
+		<navPoint id="toc223" playOrder="223">
+			<navLabel>
+				<text>205</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title219"/>
+		</navPoint>
+		<navPoint id="toc224" playOrder="224">
+			<navLabel>
+				<text>206</text>
+			</navLabel>
+			<content src="e9782014613377_c06.xhtml#title220"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc225" playOrder="225">
+		<navLabel>
+			<text>Dimanche 8h47 : la reine de coeur</text>
+		</navLabel>
+		<content src="e9782014613377_c07.xhtml"/>
+		<navPoint id="toc226" playOrder="226">
+			<navLabel>
+				<text>207</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title222"/>
+		</navPoint>
+		<navPoint id="toc227" playOrder="227">
+			<navLabel>
+				<text>208</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title223"/>
+		</navPoint>
+		<navPoint id="toc228" playOrder="228">
+			<navLabel>
+				<text>209</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title224"/>
+		</navPoint>
+		<navPoint id="toc229" playOrder="229">
+			<navLabel>
+				<text>210</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title225"/>
+		</navPoint>
+		<navPoint id="toc230" playOrder="230">
+			<navLabel>
+				<text>211</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title226"/>
+		</navPoint>
+		<navPoint id="toc231" playOrder="231">
+			<navLabel>
+				<text>212</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title227"/>
+		</navPoint>
+		<navPoint id="toc232" playOrder="232">
+			<navLabel>
+				<text>213</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title228"/>
+		</navPoint>
+		<navPoint id="toc233" playOrder="233">
+			<navLabel>
+				<text>214</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title229"/>
+		</navPoint>
+		<navPoint id="toc234" playOrder="234">
+			<navLabel>
+				<text>215</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title230"/>
+		</navPoint>
+		<navPoint id="toc235" playOrder="235">
+			<navLabel>
+				<text>216</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title231"/>
+		</navPoint>
+		<navPoint id="toc236" playOrder="236">
+			<navLabel>
+				<text>217</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title232"/>
+		</navPoint>
+		<navPoint id="toc237" playOrder="237">
+			<navLabel>
+				<text>218</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title233"/>
+		</navPoint>
+		<navPoint id="toc238" playOrder="238">
+			<navLabel>
+				<text>219</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title234"/>
+		</navPoint>
+		<navPoint id="toc239" playOrder="239">
+			<navLabel>
+				<text>220</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title235"/>
+		</navPoint>
+		<navPoint id="toc240" playOrder="240">
+			<navLabel>
+				<text>221</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title236"/>
+		</navPoint>
+		<navPoint id="toc241" playOrder="241">
+			<navLabel>
+				<text>222</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title237"/>
+		</navPoint>
+		<navPoint id="toc242" playOrder="242">
+			<navLabel>
+				<text>223</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title238"/>
+		</navPoint>
+		<navPoint id="toc243" playOrder="243">
+			<navLabel>
+				<text>224</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title239"/>
+		</navPoint>
+		<navPoint id="toc244" playOrder="244">
+			<navLabel>
+				<text>225</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title240"/>
+		</navPoint>
+		<navPoint id="toc245" playOrder="245">
+			<navLabel>
+				<text>226</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title241"/>
+		</navPoint>
+		<navPoint id="toc246" playOrder="246">
+			<navLabel>
+				<text>227</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title242"/>
+		</navPoint>
+		<navPoint id="toc247" playOrder="247">
+			<navLabel>
+				<text>228</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title243"/>
+		</navPoint>
+		<navPoint id="toc248" playOrder="248">
+			<navLabel>
+				<text>229</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title244"/>
+		</navPoint>
+		<navPoint id="toc249" playOrder="249">
+			<navLabel>
+				<text>230</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title245"/>
+		</navPoint>
+		<navPoint id="toc250" playOrder="250">
+			<navLabel>
+				<text>231</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title246"/>
+		</navPoint>
+		<navPoint id="toc251" playOrder="251">
+			<navLabel>
+				<text>232</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title247"/>
+		</navPoint>
+		<navPoint id="toc252" playOrder="252">
+			<navLabel>
+				<text>233</text>
+			</navLabel>
+			<content src="e9782014613377_c07.xhtml#title248"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc253" playOrder="253">
+		<navLabel>
+			<text>Lundi 7h12 : la fin du voyage</text>
+		</navLabel>
+		<content src="e9782014613377_c08.xhtml"/>
+		<navPoint id="toc254" playOrder="254">
+			<navLabel>
+				<text>234</text>
+			</navLabel>
+			<content src="e9782014613377_c08.xhtml#title250"/>
+		</navPoint>
+	</navPoint>
+	<navPoint id="toc255" playOrder="255">
+		<navLabel>
+			<text>Inventaire</text>
+		</navLabel>
+		<content src="e9782014613377_bm01.xhtml"/>
+	</navPoint>
+	<navPoint id="toc256" playOrder="256">
+		<navLabel>
+			<text>Fiche d’enquête</text>
+		</navLabel>
+		<content src="e9782014613377_bm02.xhtml"/>
+	</navPoint>
+	<navPoint id="toc257" playOrder="257">
+		<navLabel>
+			<text>Reflets mortels</text>
+		</navLabel>
+		<content src="e9782014613377_bm03.xhtml"/>
+	</navPoint>
+	<navPoint id="toc258" playOrder="258">
+		<navLabel>
+			<text>Copyright d’origine</text>
+		</navLabel>
+		<content src="e9782014613377_cop01.xhtml"/>
+	</navPoint>
+	<navPoint id="toc259" playOrder="259">
+		<navLabel>
+			<text>Achevé de numériser</text>
+		</navLabel>
+		<content src="acheve_3.xhtml"/>
+	</navPoint>
+</navMap>
+<pageList id="page-mapping" class="ident">
+	<navLabel><text>Paper Edition Page Mapping</text></navLabel>
+	<pageTarget id="p1" type="normal" value="1" playOrder="260">
+		<navLabel><text>Page 1</text></navLabel>
+		<content src="e9782014613377_bck01.xhtml#page-1"/>
+	</pageTarget>
+	<pageTarget id="p2" type="normal" value="2" playOrder="261">
+		<navLabel><text>Page 2</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-2"/>
+	</pageTarget>
+	<pageTarget id="p3" type="normal" value="3" playOrder="262">
+		<navLabel><text>Page 3</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-3"/>
+	</pageTarget>
+	<pageTarget id="p4" type="normal" value="4" playOrder="263">
+		<navLabel><text>Page 4</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-4"/>
+	</pageTarget>
+	<pageTarget id="p5" type="normal" value="5" playOrder="264">
+		<navLabel><text>Page 5</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-5"/>
+	</pageTarget>
+	<pageTarget id="p6" type="normal" value="6" playOrder="265">
+		<navLabel><text>Page 6</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-6"/>
+	</pageTarget>
+	<pageTarget id="p7" type="normal" value="7" playOrder="266">
+		<navLabel><text>Page 7</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-7"/>
+	</pageTarget>
+	<pageTarget id="p8" type="normal" value="8" playOrder="267">
+		<navLabel><text>Page 8</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-8"/>
+	</pageTarget>
+	<pageTarget id="p9" type="normal" value="9" playOrder="268">
+		<navLabel><text>Page 9</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-9"/>
+	</pageTarget>
+	<pageTarget id="p10" type="normal" value="10" playOrder="269">
+		<navLabel><text>Page 10</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-10"/>
+	</pageTarget>
+	<pageTarget id="p11" type="normal" value="11" playOrder="270">
+		<navLabel><text>Page 11</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-11"/>
+	</pageTarget>
+	<pageTarget id="p12" type="normal" value="12" playOrder="271">
+		<navLabel><text>Page 12</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-12"/>
+	</pageTarget>
+	<pageTarget id="p13" type="normal" value="13" playOrder="272">
+		<navLabel><text>Page 13</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-13"/>
+	</pageTarget>
+	<pageTarget id="p14" type="normal" value="14" playOrder="273">
+		<navLabel><text>Page 14</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-14"/>
+	</pageTarget>
+	<pageTarget id="p15" type="normal" value="15" playOrder="274">
+		<navLabel><text>Page 15</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-15"/>
+	</pageTarget>
+	<pageTarget id="p16" type="normal" value="16" playOrder="275">
+		<navLabel><text>Page 16</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-16"/>
+	</pageTarget>
+	<pageTarget id="p17" type="normal" value="17" playOrder="276">
+		<navLabel><text>Page 17</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-17"/>
+	</pageTarget>
+	<pageTarget id="p18" type="normal" value="18" playOrder="277">
+		<navLabel><text>Page 18</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-18"/>
+	</pageTarget>
+	<pageTarget id="p19" type="normal" value="19" playOrder="278">
+		<navLabel><text>Page 19</text></navLabel>
+		<content src="e9782014613377_fm01.xhtml#page-19"/>
+	</pageTarget>
+	<pageTarget id="p20" type="normal" value="20" playOrder="279">
+		<navLabel><text>Page 20</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-20"/>
+	</pageTarget>
+	<pageTarget id="p21" type="normal" value="21" playOrder="280">
+		<navLabel><text>Page 21</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-21"/>
+	</pageTarget>
+	<pageTarget id="p22" type="normal" value="22" playOrder="281">
+		<navLabel><text>Page 22</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-22"/>
+	</pageTarget>
+	<pageTarget id="p23" type="normal" value="23" playOrder="282">
+		<navLabel><text>Page 23</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-23"/>
+	</pageTarget>
+	<pageTarget id="p24" type="normal" value="24" playOrder="283">
+		<navLabel><text>Page 24</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-24"/>
+	</pageTarget>
+	<pageTarget id="p25" type="normal" value="25" playOrder="284">
+		<navLabel><text>Page 25</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-25"/>
+	</pageTarget>
+	<pageTarget id="p26" type="normal" value="26" playOrder="285">
+		<navLabel><text>Page 26</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-26"/>
+	</pageTarget>
+	<pageTarget id="p27" type="normal" value="27" playOrder="286">
+		<navLabel><text>Page 27</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-27"/>
+	</pageTarget>
+	<pageTarget id="p28" type="normal" value="28" playOrder="287">
+		<navLabel><text>Page 28</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-28"/>
+	</pageTarget>
+	<pageTarget id="p29" type="normal" value="29" playOrder="288">
+		<navLabel><text>Page 29</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-29"/>
+	</pageTarget>
+	<pageTarget id="p30" type="normal" value="30" playOrder="289">
+		<navLabel><text>Page 30</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-30"/>
+	</pageTarget>
+	<pageTarget id="p31" type="normal" value="31" playOrder="290">
+		<navLabel><text>Page 31</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-31"/>
+	</pageTarget>
+	<pageTarget id="p32" type="normal" value="32" playOrder="291">
+		<navLabel><text>Page 32</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-32"/>
+	</pageTarget>
+	<pageTarget id="p33" type="normal" value="33" playOrder="292">
+		<navLabel><text>Page 33</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-33"/>
+	</pageTarget>
+	<pageTarget id="p34" type="normal" value="34" playOrder="293">
+		<navLabel><text>Page 34</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-34"/>
+	</pageTarget>
+	<pageTarget id="p35" type="normal" value="35" playOrder="294">
+		<navLabel><text>Page 35</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-35"/>
+	</pageTarget>
+	<pageTarget id="p36" type="normal" value="36" playOrder="295">
+		<navLabel><text>Page 36</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-36"/>
+	</pageTarget>
+	<pageTarget id="p37" type="normal" value="37" playOrder="296">
+		<navLabel><text>Page 37</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-37"/>
+	</pageTarget>
+	<pageTarget id="p38" type="normal" value="38" playOrder="297">
+		<navLabel><text>Page 38</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-38"/>
+	</pageTarget>
+	<pageTarget id="p39" type="normal" value="39" playOrder="298">
+		<navLabel><text>Page 39</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-39"/>
+	</pageTarget>
+	<pageTarget id="p40" type="normal" value="40" playOrder="299">
+		<navLabel><text>Page 40</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-40"/>
+	</pageTarget>
+	<pageTarget id="p41" type="normal" value="41" playOrder="300">
+		<navLabel><text>Page 41</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-41"/>
+	</pageTarget>
+	<pageTarget id="p42" type="normal" value="42" playOrder="301">
+		<navLabel><text>Page 42</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-42"/>
+	</pageTarget>
+	<pageTarget id="p43" type="normal" value="43" playOrder="302">
+		<navLabel><text>Page 43</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-43"/>
+	</pageTarget>
+	<pageTarget id="p44" type="normal" value="44" playOrder="303">
+		<navLabel><text>Page 44</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-44"/>
+	</pageTarget>
+	<pageTarget id="p45" type="normal" value="45" playOrder="304">
+		<navLabel><text>Page 45</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-45"/>
+	</pageTarget>
+	<pageTarget id="p46" type="normal" value="46" playOrder="305">
+		<navLabel><text>Page 46</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-46"/>
+	</pageTarget>
+	<pageTarget id="p47" type="normal" value="47" playOrder="306">
+		<navLabel><text>Page 47</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-47"/>
+	</pageTarget>
+	<pageTarget id="p48" type="normal" value="48" playOrder="307">
+		<navLabel><text>Page 48</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-48"/>
+	</pageTarget>
+	<pageTarget id="p49" type="normal" value="49" playOrder="308">
+		<navLabel><text>Page 49</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-49"/>
+	</pageTarget>
+	<pageTarget id="p50" type="normal" value="50" playOrder="309">
+		<navLabel><text>Page 50</text></navLabel>
+		<content src="e9782014613377_c01.xhtml#page-50"/>
+	</pageTarget>
+	<pageTarget id="p51" type="normal" value="51" playOrder="310">
+		<navLabel><text>Page 51</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-51"/>
+	</pageTarget>
+	<pageTarget id="p52" type="normal" value="52" playOrder="311">
+		<navLabel><text>Page 52</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-52"/>
+	</pageTarget>
+	<pageTarget id="p53" type="normal" value="53" playOrder="312">
+		<navLabel><text>Page 53</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-53"/>
+	</pageTarget>
+	<pageTarget id="p54" type="normal" value="54" playOrder="313">
+		<navLabel><text>Page 54</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-54"/>
+	</pageTarget>
+	<pageTarget id="p55" type="normal" value="55" playOrder="314">
+		<navLabel><text>Page 55</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-55"/>
+	</pageTarget>
+	<pageTarget id="p56" type="normal" value="56" playOrder="315">
+		<navLabel><text>Page 56</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-56"/>
+	</pageTarget>
+	<pageTarget id="p57" type="normal" value="57" playOrder="316">
+		<navLabel><text>Page 57</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-57"/>
+	</pageTarget>
+	<pageTarget id="p58" type="normal" value="58" playOrder="317">
+		<navLabel><text>Page 58</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-58"/>
+	</pageTarget>
+	<pageTarget id="p59" type="normal" value="59" playOrder="318">
+		<navLabel><text>Page 59</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-59"/>
+	</pageTarget>
+	<pageTarget id="p60" type="normal" value="60" playOrder="319">
+		<navLabel><text>Page 60</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-60"/>
+	</pageTarget>
+	<pageTarget id="p61" type="normal" value="61" playOrder="320">
+		<navLabel><text>Page 61</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-61"/>
+	</pageTarget>
+	<pageTarget id="p62" type="normal" value="62" playOrder="321">
+		<navLabel><text>Page 62</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-62"/>
+	</pageTarget>
+	<pageTarget id="p63" type="normal" value="63" playOrder="322">
+		<navLabel><text>Page 63</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-63"/>
+	</pageTarget>
+	<pageTarget id="p64" type="normal" value="64" playOrder="323">
+		<navLabel><text>Page 64</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-64"/>
+	</pageTarget>
+	<pageTarget id="p65" type="normal" value="65" playOrder="324">
+		<navLabel><text>Page 65</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-65"/>
+	</pageTarget>
+	<pageTarget id="p66" type="normal" value="66" playOrder="325">
+		<navLabel><text>Page 66</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-66"/>
+	</pageTarget>
+	<pageTarget id="p67" type="normal" value="67" playOrder="326">
+		<navLabel><text>Page 67</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-67"/>
+	</pageTarget>
+	<pageTarget id="p68" type="normal" value="68" playOrder="327">
+		<navLabel><text>Page 68</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-68"/>
+	</pageTarget>
+	<pageTarget id="p69" type="normal" value="69" playOrder="328">
+		<navLabel><text>Page 69</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-69"/>
+	</pageTarget>
+	<pageTarget id="p70" type="normal" value="70" playOrder="329">
+		<navLabel><text>Page 70</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-70"/>
+	</pageTarget>
+	<pageTarget id="p71" type="normal" value="71" playOrder="330">
+		<navLabel><text>Page 71</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-71"/>
+	</pageTarget>
+	<pageTarget id="p72" type="normal" value="72" playOrder="331">
+		<navLabel><text>Page 72</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-72"/>
+	</pageTarget>
+	<pageTarget id="p73" type="normal" value="73" playOrder="332">
+		<navLabel><text>Page 73</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-73"/>
+	</pageTarget>
+	<pageTarget id="p74" type="normal" value="74" playOrder="333">
+		<navLabel><text>Page 74</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-74"/>
+	</pageTarget>
+	<pageTarget id="p75" type="normal" value="75" playOrder="334">
+		<navLabel><text>Page 75</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-75"/>
+	</pageTarget>
+	<pageTarget id="p76" type="normal" value="76" playOrder="335">
+		<navLabel><text>Page 76</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-76"/>
+	</pageTarget>
+	<pageTarget id="p77" type="normal" value="77" playOrder="336">
+		<navLabel><text>Page 77</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-77"/>
+	</pageTarget>
+	<pageTarget id="p78" type="normal" value="78" playOrder="337">
+		<navLabel><text>Page 78</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-78"/>
+	</pageTarget>
+	<pageTarget id="p79" type="normal" value="79" playOrder="338">
+		<navLabel><text>Page 79</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-79"/>
+	</pageTarget>
+	<pageTarget id="p80" type="normal" value="80" playOrder="339">
+		<navLabel><text>Page 80</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-80"/>
+	</pageTarget>
+	<pageTarget id="p81" type="normal" value="81" playOrder="340">
+		<navLabel><text>Page 81</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-81"/>
+	</pageTarget>
+	<pageTarget id="p82" type="normal" value="82" playOrder="341">
+		<navLabel><text>Page 82</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-82"/>
+	</pageTarget>
+	<pageTarget id="p83" type="normal" value="83" playOrder="342">
+		<navLabel><text>Page 83</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-83"/>
+	</pageTarget>
+	<pageTarget id="p84" type="normal" value="84" playOrder="343">
+		<navLabel><text>Page 84</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-84"/>
+	</pageTarget>
+	<pageTarget id="p85" type="normal" value="85" playOrder="344">
+		<navLabel><text>Page 85</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-85"/>
+	</pageTarget>
+	<pageTarget id="p86" type="normal" value="86" playOrder="345">
+		<navLabel><text>Page 86</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-86"/>
+	</pageTarget>
+	<pageTarget id="p87" type="normal" value="87" playOrder="346">
+		<navLabel><text>Page 87</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-87"/>
+	</pageTarget>
+	<pageTarget id="p88" type="normal" value="88" playOrder="347">
+		<navLabel><text>Page 88</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-88"/>
+	</pageTarget>
+	<pageTarget id="p89" type="normal" value="89" playOrder="348">
+		<navLabel><text>Page 89</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-89"/>
+	</pageTarget>
+	<pageTarget id="p90" type="normal" value="90" playOrder="349">
+		<navLabel><text>Page 90</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-90"/>
+	</pageTarget>
+	<pageTarget id="p91" type="normal" value="91" playOrder="350">
+		<navLabel><text>Page 91</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-91"/>
+	</pageTarget>
+	<pageTarget id="p92" type="normal" value="92" playOrder="351">
+		<navLabel><text>Page 92</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-92"/>
+	</pageTarget>
+	<pageTarget id="p93" type="normal" value="93" playOrder="352">
+		<navLabel><text>Page 93</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-93"/>
+	</pageTarget>
+	<pageTarget id="p94" type="normal" value="94" playOrder="353">
+		<navLabel><text>Page 94</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-94"/>
+	</pageTarget>
+	<pageTarget id="p95" type="normal" value="95" playOrder="354">
+		<navLabel><text>Page 95</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-95"/>
+	</pageTarget>
+	<pageTarget id="p96" type="normal" value="96" playOrder="355">
+		<navLabel><text>Page 96</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-96"/>
+	</pageTarget>
+	<pageTarget id="p97" type="normal" value="97" playOrder="356">
+		<navLabel><text>Page 97</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-97"/>
+	</pageTarget>
+	<pageTarget id="p98" type="normal" value="98" playOrder="357">
+		<navLabel><text>Page 98</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-98"/>
+	</pageTarget>
+	<pageTarget id="p99" type="normal" value="99" playOrder="358">
+		<navLabel><text>Page 99</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-99"/>
+	</pageTarget>
+	<pageTarget id="p100" type="normal" value="100" playOrder="359">
+		<navLabel><text>Page 100</text></navLabel>
+		<content src="e9782014613377_c02.xhtml#page-100"/>
+	</pageTarget>
+	<pageTarget id="p101" type="normal" value="101" playOrder="360">
+		<navLabel><text>Page 101</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-101"/>
+	</pageTarget>
+	<pageTarget id="p102" type="normal" value="102" playOrder="361">
+		<navLabel><text>Page 102</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-102"/>
+	</pageTarget>
+	<pageTarget id="p103" type="normal" value="103" playOrder="362">
+		<navLabel><text>Page 103</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-103"/>
+	</pageTarget>
+	<pageTarget id="p104" type="normal" value="104" playOrder="363">
+		<navLabel><text>Page 104</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-104"/>
+	</pageTarget>
+	<pageTarget id="p105" type="normal" value="105" playOrder="364">
+		<navLabel><text>Page 105</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-105"/>
+	</pageTarget>
+	<pageTarget id="p106" type="normal" value="106" playOrder="365">
+		<navLabel><text>Page 106</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-106"/>
+	</pageTarget>
+	<pageTarget id="p107" type="normal" value="107" playOrder="366">
+		<navLabel><text>Page 107</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-107"/>
+	</pageTarget>
+	<pageTarget id="p108" type="normal" value="108" playOrder="367">
+		<navLabel><text>Page 108</text></navLabel>
+		<content src="e9782014613377_c03.xhtml#page-108"/>
+	</pageTarget>
+	<pageTarget id="p109" type="normal" value="109" playOrder="368">
+		<navLabel><text>Page 109</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-109"/>
+	</pageTarget>
+	<pageTarget id="p110" type="normal" value="110" playOrder="369">
+		<navLabel><text>Page 110</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-110"/>
+	</pageTarget>
+	<pageTarget id="p111" type="normal" value="111" playOrder="370">
+		<navLabel><text>Page 111</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-111"/>
+	</pageTarget>
+	<pageTarget id="p112" type="normal" value="112" playOrder="371">
+		<navLabel><text>Page 112</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-112"/>
+	</pageTarget>
+	<pageTarget id="p113" type="normal" value="113" playOrder="372">
+		<navLabel><text>Page 113</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-113"/>
+	</pageTarget>
+	<pageTarget id="p114" type="normal" value="114" playOrder="373">
+		<navLabel><text>Page 114</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-114"/>
+	</pageTarget>
+	<pageTarget id="p115" type="normal" value="115" playOrder="374">
+		<navLabel><text>Page 115</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-115"/>
+	</pageTarget>
+	<pageTarget id="p116" type="normal" value="116" playOrder="375">
+		<navLabel><text>Page 116</text></navLabel>
+		<content src="e9782014613377_c04.xhtml#page-116"/>
+	</pageTarget>
+	<pageTarget id="p117" type="normal" value="117" playOrder="376">
+		<navLabel><text>Page 117</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-117"/>
+	</pageTarget>
+	<pageTarget id="p118" type="normal" value="118" playOrder="377">
+		<navLabel><text>Page 118</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-118"/>
+	</pageTarget>
+	<pageTarget id="p119" type="normal" value="119" playOrder="378">
+		<navLabel><text>Page 119</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-119"/>
+	</pageTarget>
+	<pageTarget id="p120" type="normal" value="120" playOrder="379">
+		<navLabel><text>Page 120</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-120"/>
+	</pageTarget>
+	<pageTarget id="p121" type="normal" value="121" playOrder="380">
+		<navLabel><text>Page 121</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-121"/>
+	</pageTarget>
+	<pageTarget id="p122" type="normal" value="122" playOrder="381">
+		<navLabel><text>Page 122</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-122"/>
+	</pageTarget>
+	<pageTarget id="p123" type="normal" value="123" playOrder="382">
+		<navLabel><text>Page 123</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-123"/>
+	</pageTarget>
+	<pageTarget id="p124" type="normal" value="124" playOrder="383">
+		<navLabel><text>Page 124</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-124"/>
+	</pageTarget>
+	<pageTarget id="p125" type="normal" value="125" playOrder="384">
+		<navLabel><text>Page 125</text></navLabel>
+		<content src="e9782014613377_c05.xhtml#page-125"/>
+	</pageTarget>
+	<pageTarget id="p126" type="normal" value="126" playOrder="385">
+		<navLabel><text>Page 126</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-126"/>
+	</pageTarget>
+	<pageTarget id="p127" type="normal" value="127" playOrder="386">
+		<navLabel><text>Page 127</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-127"/>
+	</pageTarget>
+	<pageTarget id="p128" type="normal" value="128" playOrder="387">
+		<navLabel><text>Page 128</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-128"/>
+	</pageTarget>
+	<pageTarget id="p129" type="normal" value="129" playOrder="388">
+		<navLabel><text>Page 129</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-129"/>
+	</pageTarget>
+	<pageTarget id="p130" type="normal" value="130" playOrder="389">
+		<navLabel><text>Page 130</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-130"/>
+	</pageTarget>
+	<pageTarget id="p131" type="normal" value="131" playOrder="390">
+		<navLabel><text>Page 131</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-131"/>
+	</pageTarget>
+	<pageTarget id="p132" type="normal" value="132" playOrder="391">
+		<navLabel><text>Page 132</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-132"/>
+	</pageTarget>
+	<pageTarget id="p133" type="normal" value="133" playOrder="392">
+		<navLabel><text>Page 133</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-133"/>
+	</pageTarget>
+	<pageTarget id="p134" type="normal" value="134" playOrder="393">
+		<navLabel><text>Page 134</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-134"/>
+	</pageTarget>
+	<pageTarget id="p135" type="normal" value="135" playOrder="394">
+		<navLabel><text>Page 135</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-135"/>
+	</pageTarget>
+	<pageTarget id="p136" type="normal" value="136" playOrder="395">
+		<navLabel><text>Page 136</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-136"/>
+	</pageTarget>
+	<pageTarget id="p137" type="normal" value="137" playOrder="396">
+		<navLabel><text>Page 137</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-137"/>
+	</pageTarget>
+	<pageTarget id="p138" type="normal" value="138" playOrder="397">
+		<navLabel><text>Page 138</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-138"/>
+	</pageTarget>
+	<pageTarget id="p139" type="normal" value="139" playOrder="398">
+		<navLabel><text>Page 139</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-139"/>
+	</pageTarget>
+	<pageTarget id="p140" type="normal" value="140" playOrder="399">
+		<navLabel><text>Page 140</text></navLabel>
+		<content src="e9782014613377_c06.xhtml#page-140"/>
+	</pageTarget>
+	<pageTarget id="p141" type="normal" value="141" playOrder="400">
+		<navLabel><text>Page 141</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-141"/>
+	</pageTarget>
+	<pageTarget id="p142" type="normal" value="142" playOrder="401">
+		<navLabel><text>Page 142</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-142"/>
+	</pageTarget>
+	<pageTarget id="p143" type="normal" value="143" playOrder="402">
+		<navLabel><text>Page 143</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-143"/>
+	</pageTarget>
+	<pageTarget id="p144" type="normal" value="144" playOrder="403">
+		<navLabel><text>Page 144</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-144"/>
+	</pageTarget>
+	<pageTarget id="p145" type="normal" value="145" playOrder="404">
+		<navLabel><text>Page 145</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-145"/>
+	</pageTarget>
+	<pageTarget id="p146" type="normal" value="146" playOrder="405">
+		<navLabel><text>Page 146</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-146"/>
+	</pageTarget>
+	<pageTarget id="p147" type="normal" value="147" playOrder="406">
+		<navLabel><text>Page 147</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-147"/>
+	</pageTarget>
+	<pageTarget id="p148" type="normal" value="148" playOrder="407">
+		<navLabel><text>Page 148</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-148"/>
+	</pageTarget>
+	<pageTarget id="p149" type="normal" value="149" playOrder="408">
+		<navLabel><text>Page 149</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-149"/>
+	</pageTarget>
+	<pageTarget id="p150" type="normal" value="150" playOrder="409">
+		<navLabel><text>Page 150</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-150"/>
+	</pageTarget>
+	<pageTarget id="p151" type="normal" value="151" playOrder="410">
+		<navLabel><text>Page 151</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-151"/>
+	</pageTarget>
+	<pageTarget id="p152" type="normal" value="152" playOrder="411">
+		<navLabel><text>Page 152</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-152"/>
+	</pageTarget>
+	<pageTarget id="p153" type="normal" value="153" playOrder="412">
+		<navLabel><text>Page 153</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-153"/>
+	</pageTarget>
+	<pageTarget id="p154" type="normal" value="154" playOrder="413">
+		<navLabel><text>Page 154</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-154"/>
+	</pageTarget>
+	<pageTarget id="p155" type="normal" value="155" playOrder="414">
+		<navLabel><text>Page 155</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-155"/>
+	</pageTarget>
+	<pageTarget id="p156" type="normal" value="156" playOrder="415">
+		<navLabel><text>Page 156</text></navLabel>
+		<content src="e9782014613377_c07.xhtml#page-156"/>
+	</pageTarget>
+	<pageTarget id="p157" type="normal" value="157" playOrder="416">
+		<navLabel><text>Page 157</text></navLabel>
+		<content src="e9782014613377_c08.xhtml#page-157"/>
+	</pageTarget>
+	<pageTarget id="p158" type="normal" value="158" playOrder="417">
+		<navLabel><text>Page 158</text></navLabel>
+		<content src="e9782014613377_c08.xhtml#page-158"/>
+	</pageTarget>
+	<pageTarget id="p159" type="normal" value="159" playOrder="418">
+		<navLabel><text>Page 159</text></navLabel>
+		<content src="e9782014613377_bm02.xhtml#page-159"/>
+	</pageTarget>
+	<pageTarget id="p160" type="normal" value="160" playOrder="419">
+		<navLabel><text>Page 160</text></navLabel>
+		<content src="e9782014613377_bm03.xhtml#page-160"/>
+	</pageTarget>
+</pageList>
+</ncx>
