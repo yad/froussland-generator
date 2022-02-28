@@ -13,7 +13,7 @@ namespace epub2json
     {
         private static Dictionary<string, string> dico = new Dictionary<string, string>()
         {
-            { "week-end-d-enfer-intro.epub", "Week-End d'Enfer - Intro" },
+            { "week-end-d-enfer-intro.epub", "Week-End d'Enfer - Préambule" },
             { "week-end-d-enfer-reflets-mortels.epub", "Week-End d'Enfer - Reflets mortels" }
         };
 
@@ -25,7 +25,7 @@ namespace epub2json
                 var book = new Book(title);
 
                 var resources = Path.Combine(epub, "OEBPS");
-                foreach(var file in Directory.GetFiles(resources))
+                foreach (var file in Directory.GetFiles(resources))
                 {
                     if (file.Contains("_c0"))
                     {
@@ -52,14 +52,19 @@ namespace epub2json
 
                             var h2 = section.Descendants("h2").First().InnerText.Replace("\u00A0", " ");
                             paragraph.Identifier = h2;
+                            int identifier;
+                            if (!int.TryParse(h2, out identifier))
+                            {
+                                paragraph.Title = h2;
+                            }
 
-                            var p = section.ChildNodes
-                                .Where(child => child.Name.Equals("p"))
+                            var p = section.Descendants()
+                                .Where(child => child.Name.Equals("p") || child.Name.Equals("li"))
                                 .Select(p => p.InnerText.Replace("\u00A0", " "));
                             paragraph.Texts.AddRange(p);
 
                             var figures = section.Descendants("figure");
-                            foreach(var figure in figures)
+                            foreach (var figure in figures)
                             {
                                 // Paragraph image = new Paragraph();
                                 // chapter.Paragraphs.Add(image);
@@ -83,6 +88,7 @@ namespace epub2json
                                     Console.WriteLine(imageLink);
                                     var imageParagraph = chapter.Paragraphs.Single(p => p.Identifier == imageLink);
 
+                                    paragraph.Texts.Remove(legend);
                                     imageParagraph.Legend = legend;
                                     imageParagraph.Image = $"/{img}";
                                 }
@@ -93,7 +99,7 @@ namespace epub2json
                     }
                 }
 
-                if (title == "Week-End d'Enfer - Intro")
+                if (title == "Week-End d'Enfer - Préambule")
                 {
                     int id = 1;
                     Paragraph current = null;
@@ -103,13 +109,13 @@ namespace epub2json
                         {
                             paragraph.Identifier = id.ToString();
                             id++;
-                            paragraph.Next.Clear();
-                            paragraph.Next.Add(id.ToString());
+                            paragraph.NextParagraphs.Clear();
+                            paragraph.NextParagraphs.Add(new Next(id));
                             current = paragraph;
                         }
                     }
 
-                    current.Next.Clear();
+                    current.NextParagraphs.Clear();
                 }
 
                 List<string> context = new List<string>();
@@ -118,12 +124,13 @@ namespace epub2json
                 var allIds = allParagraphs.Select(p => p.Identifier).Distinct();
                 var browseIds = context.Select(c => c.Split('.')[1]).Distinct();
                 var difference = allIds.Except(browseIds);
-                foreach(var missing in difference)
+                foreach (var missing in difference)
                 {
                     Console.WriteLine(missing);
                 }
 
-                var json = JsonSerializer.Serialize(book, new JsonSerializerOptions() {
+                var json = JsonSerializer.Serialize(book, new JsonSerializerOptions()
+                {
                     WriteIndented = true,
                     Encoder = JavaScriptEncoder.UnsafeRelaxedJsonEscaping,
                     PropertyNamingPolicy = JsonNamingPolicy.CamelCase,
@@ -139,10 +146,10 @@ namespace epub2json
 
         private static void BrowseParagraphs(List<string> context, Paragraph paragraph, IEnumerable<Paragraph> allParagraphs)
         {
-            foreach(var next in paragraph.Next)
+            foreach (var next in paragraph.NextParagraphs)
             {
-                var nextParagraph = allParagraphs.Single(p => p.Identifier == next);
-                var key = $"{paragraph.Identifier}.{next}";
+                var nextParagraph = allParagraphs.Single(p => p.Identifier == next.Identifier);
+                var key = $"{paragraph.Identifier}.{next.Identifier}";
                 if (!context.Contains(key))
                 {
                     context.Add(key);
@@ -153,11 +160,11 @@ namespace epub2json
 
         private static void GetNexts(Paragraph paragraph, IEnumerable<string> lines)
         {
-            var nexts = new List<string>();
+            var nexts = new List<Next>();
 
             var allLines = string.Join(' ', lines);
 
-            var parts = allLines.Split(new[] {' ', '.'});
+            var parts = allLines.Split(new[] { ' ', '.' });
             for (int i = 0; i < parts.Length; i++)
             {
                 if (parts[i].Equals("au"))
@@ -166,7 +173,7 @@ namespace epub2json
                     string nextPart = "";
                     try
                     {
-                        nextPart = parts[i+1];
+                        nextPart = parts[i + 1];
                     }
                     catch
                     {
@@ -176,7 +183,19 @@ namespace epub2json
 
                     if (int.TryParse(nextPart, out next))
                     {
-                        nexts.Add(next.ToString());
+                        var character = parts[i - 2];
+                        if (character == "Mimi,")
+                        {
+                            nexts.Add(new Next(next, "Mimi Merlin"));
+                        }
+                        else if (character == "Éric,")
+                        {
+                            nexts.Add(new Next(next, "Eric Brian"));
+                        }
+                        else
+                        {
+                            nexts.Add(new Next(next));
+                        }
                     }
                 }
             }
@@ -189,12 +208,16 @@ namespace epub2json
                 if (allLines.Contains("p. 49"))
                 {
                     image = "images/e9782014613377_i0020.jpg";
-                    nexts.AddRange(new[] { "42", "27", "43" });
+                    nexts.AddRange(new[] { "42", "27", "43" }.Select(u => new Next(u)));
                 }
                 else if (allLines.Contains("p. 99"))
                 {
                     image = "images/e9782014613377_i0030.jpg";
-                    nexts.AddRange(new[] { "47", "46", "131", "134", "132" });
+                    nexts.AddRange(new[] { "47", "46", "131", "134", "132" }.Select(u => new Next(u)));
+                }
+                else if (allLines.Contains("p. 96"))
+                {
+                    // image = "images/e9782014613377_i0003";
                 }
                 else
                 {
@@ -229,7 +252,7 @@ namespace epub2json
             }
 
 
-            paragraph.Next.AddRange(nexts);
+            paragraph.NextParagraphs.AddRange(nexts);
         }
     }
 
@@ -255,10 +278,33 @@ namespace epub2json
     class Paragraph
     {
         public string Identifier { get; set; }
+        public string Title { get; set; }
         public string Image { get; set; }
         public string Legend { get; internal set; }
         public List<string> Texts { get; } = new List<string>();
 
-        public List<string> Next { get; } = new List<string>();
+        public List<Next> NextParagraphs { get; } = new List<Next>();
+    }
+
+    class Next
+    {
+        public Next(string identifier)
+        {
+            this.Identifier = identifier;
+        }
+
+        public Next(int identifier) :
+            this(identifier.ToString())
+        {
+        }
+
+        public Next(int identifier, string character) :
+            this(identifier.ToString())
+        {
+            this.Character = character;
+        }
+
+        public string Identifier { get; private set; }
+        public string Character { get; private set; }
     }
 }
