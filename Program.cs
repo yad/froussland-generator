@@ -164,7 +164,7 @@ namespace epub2json
 
             var allLines = string.Join(' ', lines);
 
-            var parts = allLines.Split(new[] { ' ', '.' });
+            var parts = allLines.Split(new[] { ' ', '.', ',' });
             for (int i = 0; i < parts.Length; i++)
             {
                 if (parts[i].Equals("au"))
@@ -183,19 +183,71 @@ namespace epub2json
 
                     if (int.TryParse(nextPart, out next))
                     {
-                        var character = parts[i - 2];
-                        if (character == "Mimi,")
+                        var character = parts[i - 3];
+                        if (character == "Mimi")
                         {
-                            nexts.Add(new Next(next, "Mimi Merlin"));
+                            nexts.Add(new Next(next) { Condition = "Mimi Merlin" });
                         }
-                        else if (character == "Éric,")
+                        else if (character == "Éric")
                         {
-                            nexts.Add(new Next(next, "Eric Brian"));
+                            nexts.Add(new Next(next) { Condition = "Eric Brian" });
                         }
                         else
                         {
                             nexts.Add(new Next(next));
                         }
+                    }
+                }
+
+                if (parts[i].Equals("inventaire"))
+                {
+                    if (paragraph.Identifier == "Comment jouer ?")
+                    {
+                    }
+                    else if (paragraph.Identifier == "20")
+                    {
+                        paragraph.Item = "Étiquette de la veste";
+                    }
+                    else if (paragraph.Identifier == "22")
+                    {
+                        paragraph.Item = "Étiquette de la veste";
+                    }
+                    else if (paragraph.Identifier == "26")
+                    {
+                        paragraph.Item = "Lettre codée";
+                    }
+                    else if (paragraph.Identifier == "30")
+                    {
+                        paragraph.Item = "Lettre codée";
+                    }
+                    else if (paragraph.Identifier == "52")
+                    {
+                        paragraph.Item = "Livre de Lépine";
+                    }
+                    else if (paragraph.Identifier == "72")
+                    {
+                        paragraph.Item = "Livre de Lépine";
+                    }
+                    else if (paragraph.Identifier == "191")
+                    {
+                        paragraph.Item = "Laissez-passer";
+                    }
+                    else if (paragraph.Identifier == "206")
+                    {
+                        paragraph.Item = "Laissez-passer";
+                    }
+                    else if (paragraph.Identifier == "212")
+                    {
+                        paragraph.Item = "Brassard trèfle OU Brassard cœur";
+                    }
+                    else if (paragraph.Identifier == "215")
+                    {
+                        paragraph.Item = "Épée de l'homme de pique OU Épée de l'homme de cœur OU Épée de l'homme de carreau";
+                    }
+                    else
+                    {
+                        Console.WriteLine(paragraph.Identifier);
+                        throw new Exception(allLines);
                     }
                 }
             }
@@ -264,14 +316,12 @@ namespace epub2json
         }
 
         public string Title { get; private set; }
-
         public List<Chapter> Chapters { get; } = new List<Chapter>();
     }
 
     class Chapter
     {
         public string Title { get; set; }
-
         public List<Paragraph> Paragraphs { get; } = new List<Paragraph>();
     }
 
@@ -279,10 +329,10 @@ namespace epub2json
     {
         public string Identifier { get; set; }
         public string Title { get; set; }
+        public string Item { get; set; }
         public string Image { get; set; }
         public string Legend { get; internal set; }
         public List<string> Texts { get; } = new List<string>();
-
         public List<Next> NextParagraphs { get; } = new List<Next>();
     }
 
@@ -298,13 +348,7 @@ namespace epub2json
         {
         }
 
-        public Next(int identifier, string character) :
-            this(identifier.ToString())
-        {
-            this.Character = character;
-        }
-
         public string Identifier { get; private set; }
-        public string Character { get; private set; }
+        public string Condition { get; set; }
     }
 }
