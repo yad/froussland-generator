@@ -11,6 +11,12 @@ namespace epub2json
 {
     class Program
     {
+        // Fix va 187
+        // Feat possèdes
+        // http://localhost:3000/Week-End%20d'Enfer/Reflets%20mortels/Mimi%20Merlin?id=197
+        // Lettre codée
+        // http://localhost:3000/Week-End%20d'Enfer/Reflets%20mortels/Mimi%20Merlin?id=30
+
         private static Dictionary<string, string> dico = new Dictionary<string, string>()
         {
             { "week-end-d-enfer-intro.epub", "Week-End d'Enfer - Préambule" },
@@ -85,7 +91,7 @@ namespace epub2json
                                     var legend = pfigure.Single();
 
                                     var imageLink = legend.Split(new char[] { ' ', '•' })[0].Trim();
-                                    Console.WriteLine(imageLink);
+                                    Console.WriteLine("ImageLink {0}", imageLink);
                                     var imageParagraph = chapter.Paragraphs.Single(p => p.Identifier == imageLink);
 
                                     paragraph.Texts.Remove(legend);
@@ -94,7 +100,10 @@ namespace epub2json
                                 }
                             }
 
-                            GetNexts(paragraph, p);
+                            if (title != "Week-End d'Enfer - Préambule")
+                            {
+                                GetNexts(paragraph, p);
+                            }
                         }
                     }
                 }
@@ -109,24 +118,39 @@ namespace epub2json
                         {
                             paragraph.Identifier = id.ToString();
                             id++;
-                            paragraph.NextParagraphs.Clear();
                             paragraph.NextParagraphs.Add(new Next(id));
                             current = paragraph;
                         }
                     }
-
                     current.NextParagraphs.Clear();
                 }
-
-                List<string> context = new List<string>();
-                var allParagraphs = book.Chapters.SelectMany(p => p.Paragraphs);
-                BrowseParagraphs(context, allParagraphs.First(), allParagraphs);
-                var allIds = allParagraphs.Select(p => p.Identifier).Distinct();
-                var browseIds = context.Select(c => c.Split('.')[1]).Distinct();
-                var difference = allIds.Except(browseIds);
-                foreach (var missing in difference)
+                else
                 {
-                    Console.WriteLine(missing);
+                    List<string> edges = new List<string>();
+                    List<string> loops = new List<string>();
+                    var allParagraphs = book.Chapters.SelectMany(p => p.Paragraphs);
+                    BrowseParagraphs(edges, loops, allParagraphs.First(), allParagraphs);
+                    var allIds = allParagraphs.Select(p => p.Identifier).Distinct();
+                    var browseIds = edges.Select(c => c.Split('.')[1]).Distinct();
+                    var difference = allIds.Except(browseIds);
+                    foreach (var orphan in difference)
+                    {
+                        Console.WriteLine("Orphan {0}", orphan);
+                    }
+                    foreach (var loop in loops.OrderBy(u => int.Parse(u)))
+                    {
+                        // Console.WriteLine("Loop {0}", loop);
+                    }
+                    var solve = new List<string>();
+                    var current = allParagraphs.Last().Identifier;
+                    do
+                    {
+                        var to = edges.FirstOrDefault(edge => edge.Contains("." + current));
+                        solve.Insert(0, current);
+                        current = to.Split(".")[0];
+                    } while(current != "1");
+                    solve.Insert(0, current);
+                    Console.WriteLine("Solve {0}", string.Join('>', solve));
                 }
 
                 var json = JsonSerializer.Serialize(book, new JsonSerializerOptions()
@@ -144,16 +168,29 @@ namespace epub2json
             }
         }
 
-        private static void BrowseParagraphs(List<string> context, Paragraph paragraph, IEnumerable<Paragraph> allParagraphs)
+        private static void BrowseParagraphs(List<string> edges, List<string> loops, Paragraph paragraph, IEnumerable<Paragraph> allParagraphs)
         {
+            var from = edges.Select(c => c.Split(".")[0]);
+            var allBrowsed = paragraph.NextParagraphs.All(p => from.Contains(p.Identifier));
+            if (allBrowsed)
+            {
+                if (paragraph.NextParagraphs.Count == 1 && paragraph.NextParagraphs[0].Identifier == "1")
+                {
+                    // skip restart
+                }
+                else if (!loops.Contains(paragraph.Identifier))
+                {
+                    loops.Add(paragraph.Identifier);
+                }
+            }
             foreach (var next in paragraph.NextParagraphs)
             {
                 var nextParagraph = allParagraphs.Single(p => p.Identifier == next.Identifier);
                 var key = $"{paragraph.Identifier}.{next.Identifier}";
-                if (!context.Contains(key))
+                if (!edges.Contains(key))
                 {
-                    context.Add(key);
-                    BrowseParagraphs(context, nextParagraph, allParagraphs);
+                    edges.Add(key);
+                    BrowseParagraphs(edges, loops, nextParagraph, allParagraphs);
                 }
             }
         }
@@ -194,7 +231,69 @@ namespace epub2json
                         }
                         else
                         {
-                            nexts.Add(new Next(next));
+                            if (allLines.Contains("possèdes"))
+                            {
+                                if (paragraph.Identifier == "55")
+                                {
+                                    if (next == 64)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Livre de Lépine" });
+                                    }
+                                    else
+                                    {
+                                        nexts.Add(new Next(next));
+                                    }
+                                }
+                                else if (paragraph.Identifier == "187")
+                                {
+                                    if (next == 202)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Étiquette de la veste" });
+                                    }
+                                    else
+                                    {
+                                        nexts.Add(new Next(next));
+                                    }
+                                }
+                                else if (paragraph.Identifier == "197")
+                                {
+                                    if (next == 198)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Laissez-passer" });
+                                    }
+                                    else
+                                    {
+                                        nexts.Add(new Next(next));
+                                    }
+                                }
+                                else if (paragraph.Identifier == "226")
+                                {
+                                    if (next == 231)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Épée de l'homme de carreau" });
+                                    }
+                                    else if (next == 210)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Épée de l'homme de pique" });
+                                    }
+                                    else if (next == 216)
+                                    {
+                                        nexts.Add(new Next(next) { Condition = "Épée de l'homme de cœur" });
+                                    }
+                                    else
+                                    {
+                                        nexts.Add(new Next(next));
+                                    }
+                                }
+                                else
+                                {
+                                    Console.WriteLine("Owns ({0}) : {1}", paragraph.Identifier, allLines);
+                                }
+                            }
+                            else
+                            {
+                                nexts.Add(new Next(next));
+                            }
                         }
                     }
                 }
@@ -246,7 +345,7 @@ namespace epub2json
                     }
                     else
                     {
-                        Console.WriteLine(paragraph.Identifier);
+                        Console.WriteLine("Inventaire {0}", paragraph.Identifier);
                         throw new Exception(allLines);
                     }
                 }
@@ -260,12 +359,24 @@ namespace epub2json
                 if (allLines.Contains("p. 49"))
                 {
                     image = "images/e9782014613377_i0020.jpg";
-                    nexts.AddRange(new[] { "42", "27", "43" }.Select(u => new Next(u)));
+                    nexts.InsertRange(0, new[]
+                    {
+                        new Next("42") { Condition = "Mimi Merlin" },
+                        new Next("27"),
+                        new Next("43")  { Condition = "Eric Brian" }
+                    });
                 }
                 else if (allLines.Contains("p. 99"))
                 {
                     image = "images/e9782014613377_i0030.jpg";
-                    nexts.AddRange(new[] { "47", "46", "131", "134", "132" }.Select(u => new Next(u)));
+                    nexts.InsertRange(0, new[]
+                    {
+                        new Next("47") { Condition = "Lettre codée" },
+                        new Next("46"),
+                        new Next("131"),
+                        new Next("134"),
+                        new Next("132")
+                    });
                 }
                 else if (allLines.Contains("p. 96"))
                 {
@@ -303,52 +414,7 @@ namespace epub2json
                 paragraph.Image = $"/{image}";
             }
 
-
             paragraph.NextParagraphs.AddRange(nexts);
         }
-    }
-
-    class Book
-    {
-        public Book(string title)
-        {
-            Title = title;
-        }
-
-        public string Title { get; private set; }
-        public List<Chapter> Chapters { get; } = new List<Chapter>();
-    }
-
-    class Chapter
-    {
-        public string Title { get; set; }
-        public List<Paragraph> Paragraphs { get; } = new List<Paragraph>();
-    }
-
-    class Paragraph
-    {
-        public string Identifier { get; set; }
-        public string Title { get; set; }
-        public string Item { get; set; }
-        public string Image { get; set; }
-        public string Legend { get; internal set; }
-        public List<string> Texts { get; } = new List<string>();
-        public List<Next> NextParagraphs { get; } = new List<Next>();
-    }
-
-    class Next
-    {
-        public Next(string identifier)
-        {
-            this.Identifier = identifier;
-        }
-
-        public Next(int identifier) :
-            this(identifier.ToString())
-        {
-        }
-
-        public string Identifier { get; private set; }
-        public string Condition { get; set; }
     }
 }
