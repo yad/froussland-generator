@@ -11,10 +11,7 @@ namespace epub2json
 {
     class Program
     {
-        // Fix va 187
-        // Feat possèdes
-        // http://localhost:3000/Week-End%20d'Enfer/Reflets%20mortels/Mimi%20Merlin?id=197
-        // Lettre codée
+        // Lettre codée --> feature inventaire click image
         // http://localhost:3000/Week-End%20d'Enfer/Reflets%20mortels/Mimi%20Merlin?id=30
 
         private static Dictionary<string, string> dico = new Dictionary<string, string>()
@@ -204,7 +201,7 @@ namespace epub2json
             var parts = allLines.Split(new[] { ' ', '.', ',' });
             for (int i = 0; i < parts.Length; i++)
             {
-                if (parts[i].Equals("au"))
+                if (parts[i].Equals("au") || parts[i].Equals("va"))
                 {
                     int next = 0;
                     string nextPart = "";
