@@ -6,7 +6,7 @@ namespace epub2json
 {
     class BookRefletsMortels : BookBase
     {
-        public override void UseComputer(string allLines, ref string image, List<Next> nexts)
+        public override void HandleComputer(string allLines, ref string image, List<Next> nexts)
         {
             if (allLines.Contains("p. 49"))
             {
@@ -32,43 +32,52 @@ namespace epub2json
             }
             else
             {
-                base.UseComputer(allLines, ref image, nexts);
+                base.HandleComputer(allLines, ref image, nexts);
             }
         }
 
-        public override void UseInventory(Paragraph paragraph, string allLines)
+        public override void HandleInventory(Paragraph paragraph, string allLines)
         {
             if (new[] {"20", "22"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Étiquette de la veste";
+                paragraph.Items = new List<string>() { "Étiquette de la veste" };
             }
             else if (new[] {"26", "30"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Lettre codée";
+                paragraph.Items = new List<string>() { "Lettre codée" };
             }
             else if (new[] {"52", "72"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Livre de Lépine";
+                paragraph.Items = new List<string>() { "Livre de Lépine" };
             }
             else if (new[] {"191", "206"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Laissez-passer";
+                paragraph.Items = new List<string>() { "Laissez-passer" };
             }
             else if (new[] {"212"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Brassard trèfle OU Brassard cœur";
+                paragraph.Items = new List<string>()
+                {
+                    "Brassard trèfle",
+                    "Brassard cœur"
+                };
             }
             else if (new[] {"215"}.Contains(paragraph.Identifier))
             {
-                paragraph.Item = "Épée de l'homme de pique OU Épée de l'homme de cœur OU Épée de l'homme de carreau";
+                paragraph.Items = new List<string>()
+                {
+                    "Épée de l'homme de pique",
+                    "Épée de l'homme de cœur",
+                    "Épée de l'homme de carreau"
+                };
             }
             else
             {
-                base.UseInventory(paragraph, allLines);
+                base.HandleInventory(paragraph, allLines);
             }
         }
 
-        public override void UseOwns(Paragraph paragraph, int next, List<Next> nexts, string allLines)
+        public override void HandleOwns(Paragraph paragraph, int next, List<Next> nexts, string allLines)
         {
             if (paragraph.Identifier == "55")
             {
@@ -124,7 +133,68 @@ namespace epub2json
             }
             else
             {
-                base.UseOwns(paragraph, next, nexts, allLines);
+                base.HandleOwns(paragraph, next, nexts, allLines);
+            }
+        }
+
+        public override void HandleDead(Paragraph paragraph, string allLines)
+        {
+            if (new[] {
+                "5", "13", "42", "43", "84", "94", "102", "103",
+                "111", "121", "127", "129", "130", "133", "163",
+                "179", "183", "186", "190", "196", "201", "205",
+                "211", "218", "220", "221", "222"
+                }.Contains(paragraph.Identifier))
+            {
+                paragraph.IsDead = true;
+            }
+            else if (new[] { "215" }.Contains(paragraph.Identifier))
+            {
+                // ignore
+            }
+            else
+            {
+                base.HandleDead(paragraph, allLines);
+            }
+        }
+
+        public override void UseRemoveItems(Book book, Chapter chapter, Paragraph paragraph, List<string> allNextIds)
+        {
+            if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
+            {
+                // do not need to remove item
+            }
+            else if (allNextIds.All(id => new[] { "215" }.Contains(id)))
+            {
+                paragraph.RemoveItems = new List<string>()
+                {
+                    "Épée de l'homme de pique",
+                    "Épée de l'homme de cœur",
+                    "Épée de l'homme de carreau"
+                };
+            }
+            else if (allNextIds.All(id => new[] { "1" }.Contains(id)))
+            {
+                paragraph.RemoveItems = new List<string>()
+                {
+                    "Étiquette de la veste",
+                    "Lettre codée",
+                    "Livre de Lépine"
+                };
+            }
+            else if (allNextIds.All(id => new[] { "27" }.Contains(id)))
+            {
+                paragraph.RemoveItems = new List<string>()
+                {
+                    "Étiquette de la veste",
+                    "Lettre codée",
+                    "Livre de Lépine",
+                    "Laissez-passer",
+                };
+            }
+            else
+            {
+                base.UseRemoveItems(book, chapter, paragraph, allNextIds);
             }
         }
     }

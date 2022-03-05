@@ -6,10 +6,12 @@ namespace epub2json
     {
         public string Identifier { get; set; }
         public string Title { get; set; }
-        public string Item { get; set; }
+        public List<string> Items { get; set; }
         public string Image { get; set; }
-        public string Legend { get; internal set; }
+        public string Legend { get; set; }
         public List<string> Texts { get; } = new List<string>();
         public List<Next> NextParagraphs { get; } = new List<Next>();
+        public bool? IsDead { get; set; }
+        public List<string> RemoveItems { get; set; }
     }
 }

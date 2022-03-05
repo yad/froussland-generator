@@ -41,6 +41,7 @@ namespace epub2json
                     if (file.Contains("_c0"))
                     {
                         var chapter = new Chapter();
+                        chapter.Identifier = book.Chapters.Count + 1;
                         book.Chapters.Add(chapter);
 
                         var content = File.ReadAllText(file);
@@ -96,7 +97,7 @@ namespace epub2json
                                     var legend = pfigure.Single();
 
                                     var imageLink = legend.Split(new char[] { ' ', '•' })[0].Trim();
-                                    Console.WriteLine("ImageLink {0}", imageLink);
+                                    // Console.WriteLine("ImageLink {0}", imageLink);
                                     var imageParagraph = chapter.Paragraphs.Single(p => p.Identifier == imageLink);
 
                                     paragraph.Texts.Remove(legend);
@@ -140,22 +141,57 @@ namespace epub2json
                     var difference = allIds.Except(browseIds);
                     foreach (var orphan in difference)
                     {
-                        Console.WriteLine("Orphan {0}", orphan);
+                        Console.WriteLine("Orphan ({0})", orphan);
                     }
                     foreach (var loop in loops.OrderBy(u => int.Parse(u)))
                     {
-                        // Console.WriteLine("Loop {0}", loop);
+                        // Console.WriteLine("Loop ({0})", loop);
                     }
-                    var solve = new List<string>();
-                    var current = allParagraphs.Last().Identifier;
-                    do
+                    // foreach (var character in new[] { "Mmi" })
+                    // {
+                    //     var solve = new List<int?>();
+                    //     var current = int.Parse(allParagraphs.Last().Identifier);
+                    //     var allDead = allParagraphs.Where(p => p.IsDead.HasValue && p.IsDead.Value).Select(p => p.Identifier);
+                    //     var mimi = allParagraphs.SelectMany(p => p.NextParagraphs)
+                    //         .Where(p => p.Condition != "Eric Brian" && !allDead.Contains(p.Identifier))
+                    //         .Select(p => int.Parse(p.Identifier)).Distinct().ToList();
+                    //     do
+                    //     {
+                    //         var tos = edges.Where(edge => edge.Contains("." + current)).Select(t => int.Parse(t.Split(".")[0])).Where(id => mimi.Contains(id)).OrderByDescending(u => u);
+                    //         var to = tos.Last();
+                    //         solve.Insert(0, current);
+                    //         current = to;
+                    //         Console.WriteLine(to);
+                    //     } while(current != 1);
+                    //     solve.Insert(0, current);
+                    //     Console.WriteLine("Solve {0}", string.Join('>', solve));
+                    // }
+
+                    foreach (var chapter in book.Chapters)
                     {
-                        var to = edges.FirstOrDefault(edge => edge.Contains("." + current));
-                        solve.Insert(0, current);
-                        current = to.Split(".")[0];
-                    } while(current != "1");
-                    solve.Insert(0, current);
-                    Console.WriteLine("Solve {0}", string.Join('>', solve));
+                        var firstParagraph = chapter.Paragraphs.First().Identifier;
+                        // Console.WriteLine("Chapters {0}: {1}", chapter.Identifier, firstParagraph);
+
+                        foreach (var paragraph in chapter.Paragraphs)
+                        {
+                            var allNextIds = paragraph.NextParagraphs.Select(n => n.Identifier).ToList();
+                            if (paragraph.IsDead.HasValue && paragraph.IsDead.Value)
+                            {
+                                if (!allNextIds.Contains(firstParagraph))
+                                {
+                                    helper.UseRemoveItems(book, chapter, paragraph, allNextIds);
+                                }
+                                else
+                                {
+                                    var removeItems = chapter.Paragraphs.Where(p => p.Items != null).SelectMany(p => p.Items).Distinct().ToList();
+                                    if (removeItems.Any())
+                                    {
+                                        paragraph.RemoveItems = removeItems;
+                                    }
+                                }
+                            }
+                        }
+                    }
                 }
 
                 var json = JsonSerializer.Serialize(book, new JsonSerializerOptions()
@@ -206,7 +242,7 @@ namespace epub2json
 
             var allLines = string.Join(' ', lines);
 
-            var parts = allLines.Split(new[] { ' ', '.', ',' });
+            var parts = allLines.ToLower().Split(new[] { ' ', '.', ',' });
             for (int i = 0; i < parts.Length; i++)
             {
                 if (parts[i].Equals("au") || parts[i].Equals("va"))
@@ -226,11 +262,11 @@ namespace epub2json
                     if (int.TryParse(nextPart, out next))
                     {
                         var character = parts[i - 3];
-                        if (character == "Mimi")
+                        if (character == "mimi")
                         {
                             nexts.Add(new Next(next) { Condition = "Mimi Merlin" });
                         }
-                        else if (character == "Éric")
+                        else if (character == "éric")
                         {
                             nexts.Add(new Next(next) { Condition = "Eric Brian" });
                         }
@@ -238,7 +274,7 @@ namespace epub2json
                         {
                             if (allLines.Contains("possèdes"))
                             {
-                                helper.UseOwns(paragraph, next, nexts, allLines);
+                                helper.HandleOwns(paragraph, next, nexts, allLines);
                             }
                             else
                             {
@@ -250,15 +286,20 @@ namespace epub2json
 
                 if (parts[i].Equals("inventaire"))
                 {
-                    helper.UseInventory(paragraph, allLines);
+                    helper.HandleInventory(paragraph, allLines);
+                }
+
+                if (parts[i].Equals("recommence") || parts[i].Equals("reprends"))
+                {
+                    helper.HandleDead(paragraph, allLines);
                 }
             }
 
             string image = null;
 
-            if (allLines.Contains("onsulte l’ordinateur"))
+            if (allLines.ToLower().Contains("consulte l’ordinateur"))
             {
-               helper.UseComputer(allLines, ref image, nexts);
+                helper.HandleComputer(allLines, ref image, nexts);
             }
 
             else if (allLines.EndsWith(" FIN"))
