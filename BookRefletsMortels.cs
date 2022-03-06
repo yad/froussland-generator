@@ -160,7 +160,25 @@ namespace epub2json
 
         public override void UseRemoveItems(Book book, Chapter chapter, Paragraph paragraph, List<string> allNextIds)
         {
-            if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
+            if (paragraph.Identifier == "1")
+            {
+                // remove all
+                paragraph.RemoveItems = new List<string>()
+                {
+                    "Étiquette de la veste",
+                    "Lettre codée",
+                    "Livre de Lépine",
+                    "Laissez-passer",
+
+                    "Brassard trèfle",
+                    "Brassard cœur",
+
+                    "Épée de l'homme de pique",
+                    "Épée de l'homme de cœur",
+                    "Épée de l'homme de carreau"
+                };
+            }
+            else if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
             {
                 // do not need to remove item
             }

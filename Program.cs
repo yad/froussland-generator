@@ -160,7 +160,9 @@ namespace epub2json
 
                     foreach (var chapter in book.Chapters)
                     {
-                        var firstParagraph = chapter.Paragraphs.First().Identifier;
+                        var firstParagraph = chapter.Paragraphs.First();
+                        var firstParagraphId = firstParagraph.Identifier;
+                        helper.UseRemoveItems(book, chapter, firstParagraph, new List<string>());
                         // Console.WriteLine("Chapters {0}: {1}", chapter.Identifier, firstParagraph);
 
                         foreach (var paragraph in chapter.Paragraphs)
@@ -168,7 +170,7 @@ namespace epub2json
                             var allNextIds = paragraph.NextParagraphs.Select(n => n.Identifier).ToList();
                             if (paragraph.IsDead.HasValue && paragraph.IsDead.Value)
                             {
-                                if (!allNextIds.Contains(firstParagraph))
+                                if (!allNextIds.Contains(firstParagraphId))
                                 {
                                     helper.UseRemoveItems(book, chapter, paragraph, allNextIds);
                                 }
