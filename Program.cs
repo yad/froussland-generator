@@ -72,7 +72,7 @@ namespace epub2json
 
                             var p = section.Descendants()
                                 .Where(child => child.Name.Equals("p") || child.Name.Equals("li"))
-                                .Select(p => p.InnerText.Replace("\u00A0", " "));
+                                .Select(p => p.InnerText.Replace("\u00A0", " ").Replace("\n", " ").Replace("  ", " ").Replace("  ", " ").Replace("  ", " ").Replace("  ", " ").Replace("  ", " "));
                             paragraph.Texts.AddRange(p);
 
                             var figures = section.Descendants("figure");
