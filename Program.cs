@@ -147,25 +147,16 @@ namespace epub2json
                     {
                         // Console.WriteLine("Loop ({0})", loop);
                     }
-                    // foreach (var character in new[] { "Mmi" })
-                    // {
-                    //     var solve = new List<int?>();
-                    //     var current = int.Parse(allParagraphs.Last().Identifier);
-                    //     var allDead = allParagraphs.Where(p => p.IsDead.HasValue && p.IsDead.Value).Select(p => p.Identifier);
-                    //     var mimi = allParagraphs.SelectMany(p => p.NextParagraphs)
-                    //         .Where(p => p.Condition != "Eric Brian" && !allDead.Contains(p.Identifier))
-                    //         .Select(p => int.Parse(p.Identifier)).Distinct().ToList();
-                    //     do
-                    //     {
-                    //         var tos = edges.Where(edge => edge.Contains("." + current)).Select(t => int.Parse(t.Split(".")[0])).Where(id => mimi.Contains(id)).OrderByDescending(u => u);
-                    //         var to = tos.Last();
-                    //         solve.Insert(0, current);
-                    //         current = to;
-                    //         Console.WriteLine(to);
-                    //     } while(current != 1);
-                    //     solve.Insert(0, current);
-                    //     Console.WriteLine("Solve {0}", string.Join('>', solve));
-                    // }
+
+                    var last = allParagraphs.Last().Identifier;
+                    var mimi = allParagraphs.SelectMany(p => p.NextParagraphs)
+                        .Where(p => p.Condition != "Eric Brian").Select(p => p.Identifier).Distinct().ToList();
+                    Console.WriteLine("[Mimi Merlin solution]:");
+                    FindWay(edges, mimi, "1", "1", last);
+                    var eric = allParagraphs.SelectMany(p => p.NextParagraphs)
+                        .Where(p => p.Condition != "Mimi Merlin").Select(p => p.Identifier).Distinct().ToList();
+                    Console.WriteLine("[Eric Brian solution]:");
+                    FindWay(edges, eric, "1", "1", last);
 
                     foreach (var chapter in book.Chapters)
                     {
@@ -207,6 +198,37 @@ namespace epub2json
                 var targetPath = @"D:\repo\froussland\src\core\books";
                 File.WriteAllText(Path.Combine(targetPath, pathParts[0], targetFile), json, Encoding.UTF8);
             }
+        }
+
+        private static bool FindWay(List<string> edges, List<string> keep, string previous, string next, string last)
+        {
+            foreach (var edge in edges.Where(e => e.StartsWith($"{next}.")))
+            {
+                string to = edge.Split('.')[1];
+                if (to == last)
+                {
+                    Console.WriteLine($"{previous}.{last}");
+                    return true;
+                }
+                else if (!keep.Contains(to))
+                {
+                    // skip
+                }
+                else if (previous.Split('.').Contains(to))
+                {
+                    // already browse ignore
+                }
+                else
+                {
+                    var newPrevious = $"{previous}.{to}";
+                    if (FindWay(edges, keep, newPrevious, to, last))
+                    {
+                        return true;
+                    }
+                }
+            }
+
+            return false;
         }
 
         private static void BrowseParagraphs(List<string> edges, List<string> loops, Paragraph paragraph, IEnumerable<Paragraph> allParagraphs)
