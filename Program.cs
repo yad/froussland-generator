@@ -139,7 +139,7 @@ namespace epub2json
                     var allIds = allParagraphs.Select(p => p.Identifier).Distinct();
                     var browseIds = edges.Select(c => c.Split('.')[1]).Distinct();
                     var difference = allIds.Except(browseIds);
-                    foreach (var orphan in difference)
+                    foreach (var orphan in difference.Where(id => id != "1"))
                     {
                         Console.WriteLine("Orphan ({0})", orphan);
                     }
@@ -322,6 +322,8 @@ namespace epub2json
                     helper.HandleDead(paragraph, allLines);
                 }
             }
+
+            helper.HandleHiddenNext(paragraph, nexts);
 
             string image = null;
 

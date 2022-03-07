@@ -270,7 +270,7 @@ namespace epub2json
             }
         }
 
-  public override void UseRemoveItems(Book book, Chapter chapter, Paragraph paragraph, List<string> allNextIds)
+        public override void UseRemoveItems(Book book, Chapter chapter, Paragraph paragraph, List<string> allNextIds)
         {
             if (paragraph.Identifier == "1")
             {
@@ -306,6 +306,14 @@ namespace epub2json
             else
             {
                 base.UseRemoveItems(book, chapter, paragraph, allNextIds);
+            }
+        }
+
+        public override void HandleHiddenNext(Paragraph paragraph, List<Next> nexts)
+        {
+            if (paragraph.Identifier == "173")
+            {
+                nexts.Add(new Next(185) { Condition = "hidden" });
             }
         }
     }

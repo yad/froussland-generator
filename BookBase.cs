@@ -42,5 +42,7 @@ namespace epub2json
                 }
             }
         }
+
+        public abstract void HandleHiddenNext(Paragraph paragraph, List<Next> nexts);
     }
 }

@@ -234,5 +234,9 @@ namespace epub2json
                 base.UseRemoveItems(book, chapter, paragraph, allNextIds);
             }
         }
+
+        public override void HandleHiddenNext(Paragraph paragraph, List<Next> nexts)
+        {
+        }
     }
 }
