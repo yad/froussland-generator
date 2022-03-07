@@ -11,20 +11,18 @@ namespace epub2json
 {
     class Program
     {
-        // Lettre codée --> feature inventaire click image
-        // http://localhost:3000/Week-End%20d'Enfer/Reflets%20mortels/Mimi%20Merlin?id=30
-        // Feat dead-->chapter number->reset item
-
         private static Dictionary<string, string> dico = new Dictionary<string, string>()
         {
             { "week-end-d-enfer-intro.epub", "Week-End d'Enfer - Préambule" },
-            { "week-end-d-enfer-reflets-mortels.epub", "Week-End d'Enfer - Reflets mortels" }
+            { "week-end-d-enfer-reflets-mortels.epub", "Week-End d'Enfer - Reflets mortels" },
+            { "week-end-d-enfer-le-cauchemar-de-mme-henry.epub", "Week-End d'Enfer - Le Cauchemar de Mme Henry" }
         };
 
         private static Dictionary<string, BookBase> bookTypes = new Dictionary<string, BookBase>()
         {
             { "Week-End d'Enfer - Préambule", null },
-            { "Week-End d'Enfer - Reflets mortels", new BookRefletsMortels() }
+            { "Week-End d'Enfer - Reflets mortels", new BookRefletsMortels() },
+            { "Week-End d'Enfer - Le Cauchemar de Mme Henry", new BookLeCauchemarDeMmeHenry() }
         };
 
         static void Main(string[] args)
@@ -34,6 +32,8 @@ namespace epub2json
                 var title = dico[Path.GetFileName(epub)];
                 var book = new Book(title);
                 var helper = bookTypes[title];
+
+                Console.WriteLine("========== {0} ==========", title);
 
                 var resources = Path.Combine(epub, "OEBPS");
                 foreach (var file in Directory.GetFiles(resources))
@@ -96,7 +96,7 @@ namespace epub2json
                                 {
                                     var legend = pfigure.Single();
 
-                                    var imageLink = legend.Split(new char[] { ' ', '•' })[0].Trim();
+                                    var imageLink = legend.Split(new char[] { ' ', '•', '.' })[0].Trim();
                                     // Console.WriteLine("ImageLink {0}", imageLink);
                                     var imageParagraph = chapter.Paragraphs.Single(p => p.Identifier == imageLink);
 
@@ -176,7 +176,7 @@ namespace epub2json
                                 }
                                 else
                                 {
-                                    var removeItems = chapter.Paragraphs.Where(p => p.Items != null).SelectMany(p => p.Items).Distinct().ToList();
+                                    var removeItems = chapter.Paragraphs.Where(p => p.ChooseItems != null).SelectMany(p => p.ChooseItems).Distinct().ToList();
                                     if (removeItems.Any())
                                     {
                                         paragraph.RemoveItems = removeItems;
@@ -250,7 +250,11 @@ namespace epub2json
             }
             foreach (var next in paragraph.NextParagraphs)
             {
-                var nextParagraph = allParagraphs.Single(p => p.Identifier == next.Identifier);
+                var nextParagraph = allParagraphs.SingleOrDefault(p => p.Identifier == next.Identifier);
+                if (nextParagraph == null)
+                {
+                    throw new Exception(next.Identifier);
+                }
                 var key = $"{paragraph.Identifier}.{next.Identifier}";
                 if (!edges.Contains(key))
                 {

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="ean">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <dc:title id="title">Week-end d'enfer : Le Cauchemar de Mme Henry</dc:title>
+  <meta property="title-type" refines="#title">main</meta>
+  <dc:creator id="creator01">Migou</dc:creator>
+  <meta property="display-seq" refines="#creator01">1</meta>
+  <meta scheme="marc:relators" property="role" refines="#creator01">aut</meta>
+  <meta property="file-as" refines="#creator01">Migou</meta>
+  <dc:creator id="creator02">Antoine Pinchot</dc:creator>
+  <meta property="display-seq" refines="#creator02">2</meta>
+  <meta scheme="marc:relators" property="role" refines="#creator02">aut</meta>
+  <meta property="file-as" refines="#creator02">Pinchot, Antoine</meta>
+  <dc:creator id="creator03">Michel Montheillet</dc:creator>
+  <meta property="display-seq" refines="#creator03">3</meta>
+  <meta scheme="marc:relators" property="role" refines="#creator03">aut</meta>
+  <meta property="file-as" refines="#creator03">Montheillet, Michel</meta>
+  <dc:publisher>Hachette Jeunesse</dc:publisher>
+  <dc:format>application/epub+zip</dc:format>
+  <dc:date>1998-01-01</dc:date>
+  <meta property="dcterms:modified">2015-09-15T21:47:36Z</meta>
+  <dc:description>Un jeu de rôle où nos héros Mimi et Eric doivent faire face à une créature tentaculaire qui terrorise les passants dès la nuit tombée. « Copyright Electre »</dc:description>
+  <dc:identifier id="ean">9782014613360</dc:identifier>
+  <dc:language>fr</dc:language>
+  <meta content="cover-image" name="cover"/>
+</metadata>
+  <manifest><item id="_license" href="../license" media-type="text/plain"/>
+    <item href="images/e9782014613360_i0002.jpg" id="i0002" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0003.jpg" id="i0003" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0004.jpg" id="i0004" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0005.jpg" id="i0005" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0006.jpg" id="i0006" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0007.jpg" id="i0007" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0008.jpg" id="i0008" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0009.jpg" id="i0009" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0011.jpg" id="i0011" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0012.jpg" id="i0012" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0013.jpg" id="i0013" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0014.jpg" id="i0014" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0015.jpg" id="i0015" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0016.jpg" id="i0016" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0017.jpg" id="i0017" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0018.jpg" id="i0018" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0019.jpg" id="i0019" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0020.jpg" id="i0020" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0021.jpg" id="i0021" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0022.jpg" id="i0022" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0023.jpg" id="i0023" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0024.jpg" id="i0024" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0025.jpg" id="i0025" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0026.jpg" id="i0026" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0027.jpg" id="i0027" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0028.jpg" id="i0028" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0029.jpg" id="i0029" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0030.jpg" id="i0030" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0031.jpg" id="i0031" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0032.jpg" id="i0032" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0033.jpg" id="i0033" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0034.jpg" id="i0034" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0035.jpg" id="i0035" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0036.jpg" id="i0036" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0037.jpg" id="i0037" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0038.jpg" id="i0038" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0039.jpg" id="i0039" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0040.jpg" id="i0040" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0041.jpg" id="i0041" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0042.jpg" id="i0042" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0043.jpg" id="i0043" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0044.jpg" id="i0044" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_i0045.jpg" id="i0045" media-type="image/jpeg"/>
+    <item href="images/e9782014613360_cover.jpg" id="cover-image" media-type="image/jpeg" properties="cover-image"/>
+    <item href="content_css.css" id="content_css" media-type="text/css"/>
+    <item href="e9782014613360_cov01.xhtml" id="coverhtml" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_bck01.xhtml" id="bck01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_tp01.xhtml" id="tp01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_toc01.xhtml" id="toc01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm01.xhtml" id="fm01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm02.xhtml" id="fm02" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm03.xhtml" id="fm03" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm04.xhtml" id="fm04" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm05.xhtml" id="fm05" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm06.xhtml" id="fm06" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm07.xhtml" id="fm07" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm08.xhtml" id="fm08" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm09.xhtml" id="fm09" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm10.xhtml" id="fm10" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_fm11.xhtml" id="fm11" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c01.xhtml" id="c01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c02.xhtml" id="c02" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c03.xhtml" id="c03" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c04.xhtml" id="c04" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c05.xhtml" id="c05" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c06.xhtml" id="c06" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c07.xhtml" id="c07" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c08.xhtml" id="c08" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_c09.xhtml" id="c09" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_bm01.xhtml" id="bm01" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_bm02.xhtml" id="bm02" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_bm03.xhtml" id="bm03" media-type="application/xhtml+xml"/>
+    <item href="e9782014613360_cop01.xhtml" id="cop01" media-type="application/xhtml+xml"/>
+    <item href="acheve_3.xhtml" id="acheve_3" media-type="application/xhtml+xml"/>
+    <item href="acheve_css.css" id="acheve_css" media-type="text/css"/>
+    <item href="toc.ncx" id="ncx" media-type="application/x-dtbncx+xml"/>
+    <item href="toc.xhtml" id="toc" media-type="application/xhtml+xml" properties="nav"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="coverhtml"/>
+    <itemref idref="bck01"/>
+    <itemref idref="tp01"/>
+    <itemref idref="toc01"/>
+    <itemref idref="fm01"/>
+    <itemref idref="fm02"/>
+    <itemref idref="fm03"/>
+    <itemref idref="fm04"/>
+    <itemref idref="fm05"/>
+    <itemref idref="fm06"/>
+    <itemref idref="fm07"/>
+    <itemref idref="fm08"/>
+    <itemref idref="fm09"/>
+    <itemref idref="fm10"/>
+    <itemref idref="fm11"/>
+    <itemref idref="c01"/>
+    <itemref idref="c02"/>
+    <itemref idref="c03"/>
+    <itemref idref="c04"/>
+    <itemref idref="c05"/>
+    <itemref idref="c06"/>
+    <itemref idref="c07"/>
+    <itemref idref="c08"/>
+    <itemref idref="c09"/>
+    <itemref idref="bm01"/>
+    <itemref idref="bm02"/>
+    <itemref idref="bm03"/>
+    <itemref idref="cop01"/>
+    <itemref idref="acheve_3"/>
+  </spine>
+  <guide>
+    <reference href="e9782014613360_cov01.xhtml" type="cover" title="Page de couverture"/>
+  </guide>
+</package>

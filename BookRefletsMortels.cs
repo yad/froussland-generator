@@ -6,6 +6,16 @@ namespace epub2json
 {
     class BookRefletsMortels : BookBase
     {
+        private const string LettreCodee = "Lettre codée";
+        private const string EtiquetteDeLaVeste = "Étiquette de la veste";
+        private const string LivreDeLepine = "Livre de Lépine";
+        private const string LaissezPasser = "Laissez-passer";
+        private const string BrassardTrefle = "Brassard trèfle";
+        private const string BrassardCoeur = "Brassard cœur";
+        private const string EpeeDeLHommeDePique = "Épée de l'homme de pique";
+        private const string EpeeDeLHommeDeCoeur = "Épée de l'homme de cœur";
+        private const string EpeeDeLHommeDeCarreau = "Épée de l'homme de carreau";
+
         public override void HandleComputer(string allLines, ref string image, List<Next> nexts)
         {
             if (allLines.Contains("p. 49"))
@@ -23,7 +33,7 @@ namespace epub2json
                 image = "images/e9782014613377_i0030.jpg";
                 nexts.InsertRange(0, new[]
                 {
-                    new Next("47") { Condition = "Lettre codée" },
+                    new Next("47") { Condition = LettreCodee },
                     new Next("46"),
                     new Next("131"),
                     new Next("134"),
@@ -40,35 +50,35 @@ namespace epub2json
         {
             if (new[] {"20", "22"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>() { "Étiquette de la veste" };
+                paragraph.ChooseItems = new List<string>() { EtiquetteDeLaVeste };
             }
             else if (new[] {"26", "30"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>() { "Lettre codée" };
+                paragraph.ChooseItems = new List<string>() { LettreCodee };
             }
             else if (new[] {"52", "72"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>() { "Livre de Lépine" };
+                paragraph.ChooseItems = new List<string>() { LivreDeLepine };
             }
             else if (new[] {"191", "206"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>() { "Laissez-passer" };
+                paragraph.ChooseItems = new List<string>() { LaissezPasser };
             }
             else if (new[] {"212"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>()
+                paragraph.ChooseItems = new List<string>()
                 {
-                    "Brassard trèfle",
-                    "Brassard cœur"
+                    BrassardTrefle,
+                    BrassardCoeur
                 };
             }
             else if (new[] {"215"}.Contains(paragraph.Identifier))
             {
-                paragraph.Items = new List<string>()
+                paragraph.ChooseItems = new List<string>()
                 {
-                    "Épée de l'homme de pique",
-                    "Épée de l'homme de cœur",
-                    "Épée de l'homme de carreau"
+                    EpeeDeLHommeDePique,
+                    EpeeDeLHommeDeCoeur,
+                    EpeeDeLHommeDeCarreau
                 };
             }
             else
@@ -83,7 +93,7 @@ namespace epub2json
             {
                 if (next == 64)
                 {
-                    nexts.Add(new Next(next) { Condition = "Livre de Lépine" });
+                    nexts.Add(new Next(next) { Condition = LivreDeLepine });
                 }
                 else
                 {
@@ -94,7 +104,7 @@ namespace epub2json
             {
                 if (next == 202)
                 {
-                    nexts.Add(new Next(next) { Condition = "Étiquette de la veste" });
+                    nexts.Add(new Next(next) { Condition = EtiquetteDeLaVeste });
                 }
                 else
                 {
@@ -105,7 +115,7 @@ namespace epub2json
             {
                 if (next == 198)
                 {
-                    nexts.Add(new Next(next) { Condition = "Laissez-passer" });
+                    nexts.Add(new Next(next) { Condition = LaissezPasser });
                 }
                 else
                 {
@@ -116,15 +126,15 @@ namespace epub2json
             {
                 if (next == 231)
                 {
-                    nexts.Add(new Next(next) { Condition = "Épée de l'homme de carreau" });
+                    nexts.Add(new Next(next) { Condition = EpeeDeLHommeDeCarreau });
                 }
                 else if (next == 210)
                 {
-                    nexts.Add(new Next(next) { Condition = "Épée de l'homme de pique" });
+                    nexts.Add(new Next(next) { Condition = EpeeDeLHommeDePique });
                 }
                 else if (next == 216)
                 {
-                    nexts.Add(new Next(next) { Condition = "Épée de l'homme de cœur" });
+                    nexts.Add(new Next(next) { Condition = EpeeDeLHommeDeCoeur });
                 }
                 else
                 {
@@ -162,20 +172,29 @@ namespace epub2json
         {
             if (paragraph.Identifier == "1")
             {
+                // add starter kit
+                paragraph.AddItems = new List<string>()
+                {
+                    "Tazer",
+                    "Bombe au poivre",
+                    "Téléphone portable",
+                    "Électropass"
+                };
+
                 // remove all
                 paragraph.RemoveItems = new List<string>()
                 {
-                    "Étiquette de la veste",
-                    "Lettre codée",
-                    "Livre de Lépine",
-                    "Laissez-passer",
+                    EtiquetteDeLaVeste,
+                    LettreCodee,
+                    LivreDeLepine,
+                    LaissezPasser,
 
-                    "Brassard trèfle",
-                    "Brassard cœur",
+                    BrassardTrefle,
+                    BrassardCoeur,
 
-                    "Épée de l'homme de pique",
-                    "Épée de l'homme de cœur",
-                    "Épée de l'homme de carreau"
+                    EpeeDeLHommeDePique,
+                    EpeeDeLHommeDeCoeur,
+                    EpeeDeLHommeDeCarreau
                 };
             }
             else if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
@@ -186,28 +205,28 @@ namespace epub2json
             {
                 paragraph.RemoveItems = new List<string>()
                 {
-                    "Épée de l'homme de pique",
-                    "Épée de l'homme de cœur",
-                    "Épée de l'homme de carreau"
+                    EpeeDeLHommeDePique,
+                    EpeeDeLHommeDeCoeur,
+                    EpeeDeLHommeDeCarreau
                 };
             }
             else if (allNextIds.All(id => new[] { "1" }.Contains(id)))
             {
                 paragraph.RemoveItems = new List<string>()
                 {
-                    "Étiquette de la veste",
-                    "Lettre codée",
-                    "Livre de Lépine"
+                    EtiquetteDeLaVeste,
+                    LettreCodee,
+                    LivreDeLepine
                 };
             }
             else if (allNextIds.All(id => new[] { "27" }.Contains(id)))
             {
                 paragraph.RemoveItems = new List<string>()
                 {
-                    "Étiquette de la veste",
-                    "Lettre codée",
-                    "Livre de Lépine",
-                    "Laissez-passer",
+                    EtiquetteDeLaVeste,
+                    LettreCodee,
+                    LivreDeLepine,
+                    LaissezPasser,
                 };
             }
             else

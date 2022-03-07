@@ -14,7 +14,7 @@ namespace epub2json
 
         public virtual void HandleInventory(Paragraph paragraph, string allLines)
         {
-            Console.WriteLine("Inventaire {0}", paragraph.Identifier);
+            Console.WriteLine("Inventory ({0})", paragraph.Identifier);
             throw new Exception(allLines);
         }
 
@@ -35,10 +35,10 @@ namespace epub2json
             var prevChapters = book.Chapters.Where(c => c.Identifier <= chapter.Identifier);
             foreach(var prevChapter in prevChapters)
             {
-                var allParagraphsItems = prevChapter.Paragraphs.Where(p => p.Items != null);
+                var allParagraphsItems = prevChapter.Paragraphs.Where(p => p.ChooseItems != null);
                 foreach(var paragraphItems in allParagraphsItems)
                 {
-                    Console.WriteLine("\tItem ({0}/{1}): {2}", prevChapter.Identifier, paragraphItems.Identifier, string.Join(" || ", paragraphItems.Items));
+                    Console.WriteLine("\tItem ({0}/{1}): {2}", prevChapter.Identifier, paragraphItems.Identifier, string.Join(" || ", paragraphItems.ChooseItems));
                 }
             }
         }
