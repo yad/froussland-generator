@@ -299,14 +299,14 @@ namespace epub2json
                     CrochetDeFer
                 };
             }
-            else if (allNextIds.All(id => new[] { "18", "84", "100" }.Contains(id)))
-            {
-                // do not need to remove item
-            }
-            else
-            {
-                base.UseRemoveItems(book, chapter, paragraph, allNextIds);
-            }
+            // else if (allNextIds.All(id => new[] { "18", "84", "100" }.Contains(id)))
+            // {
+            //     // do not need to remove item
+            // }
+            // else
+            // {
+            //     base.UseRemoveItems(book, chapter, paragraph, allNextIds);
+            // }
         }
 
         public override void HandleHiddenNext(Paragraph paragraph, List<Next> nexts)

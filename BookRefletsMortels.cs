@@ -197,42 +197,42 @@ namespace epub2json
                     EpeeDeLHommeDeCarreau
                 };
             }
-            else if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
-            {
-                // do not need to remove item
-            }
-            else if (allNextIds.All(id => new[] { "215" }.Contains(id)))
-            {
-                paragraph.RemoveItems = new List<string>()
-                {
-                    EpeeDeLHommeDePique,
-                    EpeeDeLHommeDeCoeur,
-                    EpeeDeLHommeDeCarreau
-                };
-            }
-            else if (allNextIds.All(id => new[] { "1" }.Contains(id)))
-            {
-                paragraph.RemoveItems = new List<string>()
-                {
-                    EtiquetteDeLaVeste,
-                    LettreCodee,
-                    LivreDeLepine
-                };
-            }
-            else if (allNextIds.All(id => new[] { "27" }.Contains(id)))
-            {
-                paragraph.RemoveItems = new List<string>()
-                {
-                    EtiquetteDeLaVeste,
-                    LettreCodee,
-                    LivreDeLepine,
-                    LaissezPasser,
-                };
-            }
-            else
-            {
-                base.UseRemoveItems(book, chapter, paragraph, allNextIds);
-            }
+            // else if (allNextIds.All(id => new[] { "47", "80", "88", "178", "203", "209", "225", "227" }.Contains(id)))
+            // {
+            //     // do not need to remove item
+            // }
+            // else if (allNextIds.All(id => new[] { "215" }.Contains(id)))
+            // {
+            //     paragraph.RemoveItems = new List<string>()
+            //     {
+            //         EpeeDeLHommeDePique,
+            //         EpeeDeLHommeDeCoeur,
+            //         EpeeDeLHommeDeCarreau
+            //     };
+            // }
+            // else if (allNextIds.All(id => new[] { "1" }.Contains(id)))
+            // {
+            //     paragraph.RemoveItems = new List<string>()
+            //     {
+            //         EtiquetteDeLaVeste,
+            //         LettreCodee,
+            //         LivreDeLepine
+            //     };
+            // }
+            // else if (allNextIds.All(id => new[] { "27" }.Contains(id)))
+            // {
+            //     paragraph.RemoveItems = new List<string>()
+            //     {
+            //         EtiquetteDeLaVeste,
+            //         LettreCodee,
+            //         LivreDeLepine,
+            //         LaissezPasser,
+            //     };
+            // }
+            // else
+            // {
+            //     base.UseRemoveItems(book, chapter, paragraph, allNextIds);
+            // }
         }
 
         public override void HandleHiddenNext(Paragraph paragraph, List<Next> nexts)
